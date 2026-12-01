@@ -43,6 +43,7 @@ O **MacroBR** nasceu de um controle real de dieta feito em planilha: registro di
 - **Metas de referência por perfil:** déficit e proteína mudam conforme sexo, idade, peso, % de gordura, nível de treino e objetivo, sempre com base em estudos e editáveis pela pessoa.
 - **Tudo com fonte:** cada regra de cálculo aponta para o estudo que a sustenta (autor, ano, DOI).
 - **Grátis e open source:** e com custo zero para manter no ar (ver [ADR 0005](docs/decisoes/0005-hospedagem-gratuita.md)).
+- **Tema claro e escuro:** segue a configuração do celular e pode ser trocado no Perfil.
 
 ---
 
@@ -55,13 +56,14 @@ Primeira etapa do app. A pessoa informa:
 | Dado | Obrigatório | Uso |
 |---|---|---|
 | Sexo, idade, peso e altura | ✅ | Cálculo da TMB e do gasto diário |
-| Objetivo (perder gordura, ganhar massa, recomposição, manter) | ✅ | Define déficit/superávit e proteína |
-| Nível de atividade (treinos por semana, tipo de treino, rotina de trabalho) | ✅ | Ajusta o gasto diário |
+| Objetivo (**um só**: perder gordura, ganhar massa, recomposição ou manter) | ✅ | Define déficit/superávit e proteína. Quem tenta marcar perder gordura **e** ganhar massa é levado para a **Recomposição**, com aviso |
+| Dia a dia, sem contar treinos (sentado a maior parte do dia, em pé/andando parte do dia, se movimenta bastante) | ✅ | Ajusta o gasto diário. Não depende de a pessoa trabalhar |
+| Treinos: **cada tipo** (musculação, cardio, esporte) com **vezes por semana** e **duração média**, ou "não treino no momento" | ✅ | Soma o gasto de cada tipo de treino ao gasto diário |
 | % de gordura por **bioimpedância** (balança ou avaliação) | Opcional | Calcula massa magra e deixa as metas mais precisas |
 | Medida da cintura | Opcional | Estimativa complementar de composição corporal |
 | Peso-alvo e prazo | Opcional | Previsão de quando a meta é atingida |
 | Preferências e restrições alimentares (alergias/intolerâncias, tipo de dieta, alimentos que não come, orçamento) | Opcional | Filtra as sugestões de alimentação para não indicar o que a pessoa não pode ou não quer comer |
-| Condições de saúde (gestação/amamentação, diabetes, doença renal, histórico de transtorno alimentar) | ✅ | Segurança: se marcar alguma, o app só registra e acompanha. Não gera metas de déficit nem sugestões de alimentação e orienta procurar nutricionista ou médico |
+| Condições de saúde (gestação/amamentação, diabetes, doença renal, histórico de transtorno alimentar) | ✅ | Segurança: mostra um aviso específico para cada condição, com o profissional indicado, e ativa o **modo acompanhamento** (ver abaixo) |
 
 O app devolve:
 
@@ -72,6 +74,19 @@ O app devolve:
 - **"Por que esse valor?"**: cada número com a fonte científica ao lado.
 
 As metas são **reavaliadas** conforme o peso muda.
+
+#### Modo acompanhamento (condições de saúde)
+
+Quem marca alguma condição de saúde não recebe metas calculadas pelo app. O app continua funcionando para registrar e acompanhar:
+
+- **Aviso por condição**, indicando o profissional: obstetra e nutricionista (gestação/amamentação), endocrinologista e nutricionista (diabetes), nefrologista e nutricionista (doença renal), equipe de saúde (histórico de transtorno alimentar). Para os treinos, a orientação é seguir o médico sobre tipo e intensidade.
+- **Metas do profissional (opcional):** a pessoa pode digitar as metas de calorias, proteína e água que o médico ou nutricionista definiu, e indicar quem definiu. As telas Hoje e Semanas passam a comparar com essas metas. O que ficar vazio é só registrado, sem comparação.
+- **Histórico de transtorno alimentar:** os números de calorias ficam **escondidos por padrão**. O app mostra só o registro das refeições, da água e dos treinos, e a pessoa só ativa os números se a equipe de saúde recomendar.
+- Não há metas de déficit, proteína recomendada pelo app nem sugestões de alimentação.
+
+#### Telas do MVP
+
+O protótipo das telas foi desenhado nos temas claro e escuro: Avaliação inicial (dados), Resultado com as metas, Modo acompanhamento (metas do profissional), Hoje, Diário e Semanas. Os números usados no protótipo são de exemplo e batem com os testes do `packages/core`.
 
 ### 2. Registro diário
 
@@ -239,7 +254,7 @@ macro-br/
 
 ## Roadmap
 
-- [ ] **Fase 0 — Planejamento:** README, escopo do MVP, telas (Hoje, Diário, Semanas, Avaliação inicial)
+- [x] **Fase 0 — Planejamento:** README, escopo do MVP, telas (Hoje, Diário, Semanas, Avaliação inicial)
 - [ ] **Fase 1 — Base:** monorepo (pnpm + Turborepo), CI, `packages/core` com as primeiras regras versionadas e testes, `referencias.ts`, `packages/contracts`, `docs/regras.md` e primeiros ADRs
 - [ ] **Fase 2 — API e banco:** API em Hono, `packages/db` com Drizzle e migrations, modelo de dados (usuários, preferências e restrições alimentares, alimentos, refeições, atividades, pesagens, dias, semanas com meta da época e versão da regra usada, consentimentos com data/hora e versão dos termos), importação dos dados da planilha
 - [ ] **Fase 3 — App web + mobile (Expo):** cadastro com consentimento (LGPD), avaliação inicial, Hoje, Diário (refeições, água, atividades, peso e medidas), Semanas, gráficos, Termos de Uso e Política de Privacidade, exportar dados e excluir conta — **MVP**
@@ -273,7 +288,7 @@ A prescrição dietética e a elaboração de plano alimentar individual são at
 - **Informa e acompanha, não prescreve:** os números são estimativas e metas de referência tiradas de estudos, e a pessoa pode ajustar a própria meta.
 - **Linguagem:** usa "meta", "estimativa", "referência" e "sugestão". Não usa "sua dieta" nem "seu plano alimentar".
 - **Sugestões de alimentação:** são dicas e combinações editáveis, não um cardápio fixo, e sempre vêm com o aviso para procurar um nutricionista quando necessário.
-- **Condições de saúde:** quem marca alguma condição na avaliação inicial não recebe metas de déficit nem sugestões de alimentação, só registro e acompanhamento, e é orientado a procurar um profissional.
+- **Condições de saúde:** quem marca alguma condição na avaliação inicial não recebe metas calculadas pelo app nem sugestões de alimentação. Recebe um aviso indicando o profissional e pode usar as metas que o próprio profissional definiu (modo acompanhamento).
 - **IA:** o chat não se apresenta como nutricionista, só monta "exemplos de dia alimentar" editáveis com base na meta que a pessoa definiu e encaminha para um profissional quando a pergunta envolve doença, sintomas ou plano individual.
 
 ## Licença
