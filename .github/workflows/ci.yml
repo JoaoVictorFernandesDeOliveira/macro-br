@@ -1,0 +1,51 @@
+name: CI
+
+# Roda a cada push e a cada pull request na branch main
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Se um novo push chegar, cancela a execução anterior da mesma branch
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  qualidade:
+    name: Lint, formatação, tipos e testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v7
+
+      - name: Instalar o pnpm (versão do package.json)
+        uses: pnpm/action-setup@v6
+        with:
+          cache: true
+
+      - name: Instalar o Node.js (versão do .nvmrc)
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Instalar dependências
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Formatação
+        run: pnpm format:check
+
+      - name: Checagem de tipos
+        run: pnpm typecheck
+
+      - name: Testes
+        run: pnpm test

@@ -4,6 +4,7 @@
 
 ![status](https://img.shields.io/badge/status-em%20planejamento-yellow)
 ![licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-blue)
+[![CI](https://github.com/JoaoVictorFernandesDeOliveira/macro-br/actions/workflows/ci.yml/badge.svg)](https://github.com/JoaoVictorFernandesDeOliveira/macro-br/actions/workflows/ci.yml)
 
 ---
 
