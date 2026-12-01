@@ -3,7 +3,7 @@
 > App web e mobile para controle de **calorias, proteína e água**, com base de alimentos brasileira (TACO), **margem de erro mín–média–máx** em tudo e **regras de cálculo baseadas em estudos científicos**.
 
 ![status](https://img.shields.io/badge/status-em%20planejamento-yellow)
-![licença](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)
+![licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-blue)
 
 ---
 
@@ -275,4 +275,6 @@ A prescrição dietética e a elaboração de plano alimentar individual são at
 
 ## Licença
 
-Distribuído sob a licença MIT. Veja [`LICENSE`](LICENSE).
+Distribuído sob a licença **GNU AGPL-3.0**. Veja [`LICENSE`](LICENSE).
+
+Em resumo: você pode usar, estudar, modificar e distribuir o código, desde que mantenha os créditos e **disponibilize o código-fonte das suas modificações sob a mesma licença**, inclusive quando o app for oferecido pela internet.
