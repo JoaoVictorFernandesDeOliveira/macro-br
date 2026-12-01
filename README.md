@@ -255,7 +255,7 @@ macro-br/
 ## Roadmap
 
 - [x] **Fase 0 — Planejamento:** README, escopo do MVP, telas (Hoje, Diário, Semanas, Avaliação inicial)
-- [ ] **Fase 1 — Base:** monorepo (pnpm + Turborepo), CI, `packages/core` com as primeiras regras versionadas e testes, `referencias.ts`, `packages/contracts`, `docs/regras.md` e primeiros ADRs
+- [x] **Fase 1 — Base:** monorepo (pnpm + Turborepo), CI, `packages/core` com as primeiras regras versionadas e testes, `referencias.ts`, `packages/contracts`, `docs/regras.md` e primeiros ADRs
 - [ ] **Fase 2 — API e banco:** API em Hono, `packages/db` com Drizzle e migrations, modelo de dados (usuários, preferências e restrições alimentares, alimentos, refeições, atividades, pesagens, dias, semanas com meta da época e versão da regra usada, consentimentos com data/hora e versão dos termos), importação dos dados da planilha
 - [ ] **Fase 3 — App web + mobile (Expo):** cadastro com consentimento (LGPD), avaliação inicial, Hoje, Diário (refeições, água, atividades, peso e medidas), Semanas, gráficos, Termos de Uso e Política de Privacidade, exportar dados e excluir conta — **MVP**
 - [ ] **Fase 4 — Lembretes e offline:** lembretes opcionais (água, pesagem, refeições) e uso sem internet com sincronização depois
@@ -279,7 +279,7 @@ macro-br/
 
 ## Aviso importante
 
-Este app é uma ferramenta de acompanhamento e educação. **Não substitui** nutricionista, nutrólogo ou médico. Pessoas gestantes, menores de idade, com diabetes, doença renal ou histórico de transtorno alimentar devem procurar acompanhamento profissional antes de seguir qualquer meta.
+Este app é uma ferramenta de acompanhamento e educação para **maiores de 18 anos**. **Não substitui** nutricionista, nutrólogo ou médico. Pessoas gestantes, menores de idade, com diabetes, doença renal ou histórico de transtorno alimentar devem procurar acompanhamento profissional antes de seguir qualquer meta.
 
 ### Dentro da lei
 
