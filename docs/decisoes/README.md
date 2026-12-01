@@ -12,6 +12,7 @@ Cada arquivo desta pasta registra **uma decisão importante** do projeto: o cont
 | [0004](0004-licenca-agpl.md) | Licença AGPL-3.0 | Aceita |
 | [0005](0005-hospedagem-gratuita.md) | Hospedagem e distribuição com custo zero | Aceita |
 | [0006](0006-banco-drizzle-pglite.md) | Banco: Drizzle com migrations, PGlite nos testes e Neon em produção | Aceita |
+| [0007](0007-autenticacao-better-auth.md) | Autenticação com Better Auth | Aceita |
 
 ## Como criar um ADR
 

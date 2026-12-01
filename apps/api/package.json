@@ -1,0 +1,28 @@
+{
+  "name": "@macro-br/api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "API do MacroBR (Hono + Better Auth), feita para rodar no Cloudflare Workers.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@hono/zod-openapi": "^1.6.3",
+    "@macro-br/contracts": "workspace:*",
+    "@macro-br/db": "workspace:*",
+    "better-auth": "^1.7.29",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@types/node": "^24.19.4",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

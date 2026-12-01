@@ -2,13 +2,19 @@ import { sql } from 'drizzle-orm';
 import { boolean, check, index, pgTable, text, timestamp, uuid } from 'drizzle-orm/pg-core';
 import { themeEnum } from './enums.js';
 
+/**
+ * Usuários. As colunas name, email_verified, image e updated_at são as que o
+ * Better Auth exige. A senha não fica aqui: o hash fica em accounts.password.
+ */
 export const users = pgTable('users', {
   id: uuid('id').primaryKey().defaultRandom(),
+  name: text('name').notNull().default(''),
   email: text('email').notNull().unique(),
-  /** Sempre o hash (nunca a senha). */
-  passwordHash: text('password_hash').notNull(),
+  emailVerified: boolean('email_verified').notNull().default(false),
+  image: text('image'),
   theme: themeEnum('theme').notNull().default('system'),
   createdAt: timestamp('created_at', { withTimezone: true }).notNull().defaultNow(),
+  updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
 });
 
 /**

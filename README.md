@@ -202,6 +202,7 @@ As regras vão mudar com o tempo (novos estudos, ajustes de coeficientes, novos 
 | Dados no app | TanStack Query | Cache e sincronização com a API; base para o modo offline |
 | API | Hono + `@hono/zod-openapi`, rodando no Cloudflare Workers | Leve, tipada, gera documentação OpenAPI e cliente tipado para o app |
 | Contratos | Zod (`packages/contracts`) | Formato dos dados definido uma vez e usado na API e no app |
+| Autenticação | Better Auth (e-mail e senha, sessões) | Senha só com hash, sessões seguras e cadastro que exige os consentimentos da LGPD (ver [ADR 0007](docs/decisoes/0007-autenticacao-better-auth.md)) |
 | Banco | PostgreSQL + Drizzle ORM | Schema em TypeScript, migrations versionadas no Git |
 | Cálculos | TypeScript (`packages/core`) | Funções puras com regras versionadas e fontes científicas |
 | Testes | Vitest | Toda função do `core` testada |
