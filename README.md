@@ -2,7 +2,7 @@
 
 > App web e mobile para controle de **calorias, proteína e água**, com base de alimentos brasileira (TACO), **margem de erro mín–média–máx** em tudo e **regras de cálculo baseadas em estudos científicos**.
 
-![status](https://img.shields.io/badge/status-em%20planejamento-yellow)
+![status](https://img.shields.io/badge/status-em%20desenvolvimento-orange)
 ![licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-blue)
 [![CI](https://github.com/JoaoVictorFernandesDeOliveira/macro-br/actions/workflows/ci.yml/badge.svg)](https://github.com/JoaoVictorFernandesDeOliveira/macro-br/actions/workflows/ci.yml)
 
@@ -42,7 +42,7 @@ O **MacroBR** nasceu de um controle real de dieta feito em planilha: registro di
 - **Margem de erro em tudo:** consumo, déficit e proteína sempre em **mínimo, média e máximo**.
 - **Metas de referência por perfil:** déficit e proteína mudam conforme sexo, idade, peso, % de gordura, nível de treino e objetivo, sempre com base em estudos e editáveis pela pessoa.
 - **Tudo com fonte:** cada regra de cálculo aponta para o estudo que a sustenta (autor, ano, DOI).
-- **Grátis e open source.**
+- **Grátis e open source:** e com custo zero para manter no ar (ver [ADR 0005](docs/decisoes/0005-hospedagem-gratuita.md)).
 
 ---
 
@@ -122,7 +122,8 @@ As metas são **reavaliadas** conforme o peso muda.
 
 ### 8. Integrações
 
-- **Apple Health** (iOS) e **Health Connect** (Android): passos, calorias ativas e treinos.
+- **Health Connect** (Android): passos, calorias ativas e treinos.
+- **Apple Health** (iOS): fica para quando houver conta de desenvolvedor da Apple, já que no iPhone o app roda pelo navegador (ver [ADR 0005](docs/decisoes/0005-hospedagem-gratuita.md)).
 - O gasto do relógio entra como estimativa e é **calibrado pela variação real do peso** ao longo das semanas (gasto adaptativo).
 
 ### 9. Conteúdo educativo
@@ -184,14 +185,15 @@ As regras vão mudar com o tempo (novos estudos, ajustes de coeficientes, novos 
 | Monorepo | pnpm workspaces + Turborepo | Um repositório para API, app e pacotes compartilhados, com builds e testes em cache |
 | App (web + Android + iOS) | Expo (React Native + React Native Web) + Expo Router | Um código só para as três plataformas |
 | Dados no app | TanStack Query | Cache e sincronização com a API; base para o modo offline |
-| API | Node.js + Hono + `@hono/zod-openapi` | Leve, tipada, gera documentação OpenAPI e cliente tipado para o app |
+| API | Hono + `@hono/zod-openapi`, rodando no Cloudflare Workers | Leve, tipada, gera documentação OpenAPI e cliente tipado para o app |
 | Contratos | Zod (`packages/contracts`) | Formato dos dados definido uma vez e usado na API e no app |
 | Banco | PostgreSQL + Drizzle ORM | Schema em TypeScript, migrations versionadas no Git |
 | Cálculos | TypeScript (`packages/core`) | Funções puras com regras versionadas e fontes científicas |
 | Testes | Vitest | Toda função do `core` testada |
 | CI | GitHub Actions | Lint, checagem de tipos e testes a cada push |
 | Bases de alimentos | TACO/TBCA, USDA FoodData Central, Open Food Facts | Base brasileira primeiro, outras como complemento |
-| Integrações de saúde | Apple Health (HealthKit), Health Connect | Passos, calorias ativas e treinos |
+| Integrações de saúde | Health Connect (Apple Health no futuro) | Passos, calorias ativas e treinos |
+| Hospedagem (custo zero) | Cloudflare (app web e API), Neon (PostgreSQL), EAS Build (APK Android) | Planos gratuitos; Android por APK e iPhone pelo navegador |
 
 ## Arquitetura
 
@@ -244,7 +246,7 @@ macro-br/
 - [ ] **Fase 4 — Lembretes e offline:** lembretes opcionais (água, pesagem, refeições) e uso sem internet com sincronização depois
 - [ ] **Fase 5 — IA:** registro em texto livre, chat/coach, exemplo de dia alimentar
 - [ ] **Fase 6 — Sugestões de alimentação:** passo de preferências e restrições na avaliação inicial e sugestões filtradas por elas
-- [ ] **Fase 7 — Integrações:** Apple Health e Health Connect, gasto adaptativo
+- [ ] **Fase 7 — Integrações:** Health Connect e gasto adaptativo (Apple Health quando houver conta de desenvolvedor da Apple)
 
 **Depois do MVP (sem fase definida):** relatório em PDF para levar ao nutricionista ou médico e fotos de progresso.
 
