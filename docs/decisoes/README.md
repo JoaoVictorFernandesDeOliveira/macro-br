@@ -11,6 +11,7 @@ Cada arquivo desta pasta registra **uma decisão importante** do projeto: o cont
 | [0003](0003-regras-versionadas.md) | Regras de cálculo versionadas e com fonte | Aceita |
 | [0004](0004-licenca-agpl.md) | Licença AGPL-3.0 | Aceita |
 | [0005](0005-hospedagem-gratuita.md) | Hospedagem e distribuição com custo zero | Aceita |
+| [0006](0006-banco-drizzle-pglite.md) | Banco: Drizzle com migrations, PGlite nos testes e Neon em produção | Aceita |
 
 ## Como criar um ADR
 

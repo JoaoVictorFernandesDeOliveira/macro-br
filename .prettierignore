@@ -6,3 +6,4 @@ coverage/
 pnpm-lock.yaml
 LICENSE
 README.md
+packages/db/migrations/
