@@ -1,0 +1,2 @@
+# Garante quebra de linha LF no repositório, mesmo no Windows
+* text=auto eol=lf

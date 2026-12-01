@@ -1,0 +1,36 @@
+{
+  "name": "macro-br",
+  "version": "0.0.0",
+  "private": true,
+  "description": "App web e mobile para controle de calorias, proteína e água, com base de alimentos brasileira e regras de cálculo baseadas em estudos científicos.",
+  "license": "AGPL-3.0-only",
+  "author": "João Victor Fernandes De Oliveira",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoaoVictorFernandesDeOliveira/macro-br.git"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}
