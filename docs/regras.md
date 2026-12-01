@@ -1,0 +1,104 @@
+# Regras de cálculo
+
+Este documento lista todas as regras de cálculo do MacroBR: o que cada uma calcula, para quem vale, o valor usado e o estudo que a sustenta.
+
+**Regra do projeto:** nenhuma regra de cálculo entra no código sem fonte. As fontes ficam em [`packages/core/src/referencias.ts`](../packages/core/src/referencias.ts) e aqui.
+
+## Como as regras são versionadas
+
+- Cada regra tem um **id** e uma **versão** (ex.: `bmr-mifflin-st-jeor@v1`).
+- Mudar uma regra (novo estudo, novo coeficiente, nova margem) = criar uma **nova versão**, com fonte e testes. A versão antiga continua no código.
+- Cada meta salva no banco guarda **qual versão de regra a gerou**. Assim, as semanas antigas mostram a meta da época, calculada pela regra da época.
+- Toda mudança de versão é registrada no histórico da regra, neste documento.
+
+Veja também a decisão [ADR 0003 — Regras de cálculo versionadas](decisoes/0003-regras-versionadas.md).
+
+## Regras em uso
+
+| Regra                                 | Versão | O que calcula                            | Valor                                         | Para quem                                              | Fontes                                          | Código                                                                          |
+| ------------------------------------- | ------ | ---------------------------------------- | --------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------- |
+| `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia | Equação de Mifflin-St Jeor, com faixa de ±10% | Adultos saudáveis (estudo com pessoas de 19 a 78 anos) | Mifflin et al., 1990; Frankenfield et al., 2005 | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
+| `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia         | 1,6 g/kg/dia                                  | Adultos saudáveis que fazem musculação                 | Morton et al., 2018                             | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
+
+---
+
+### `bmr-mifflin-st-jeor` — Taxa metabólica basal
+
+**Fórmula (v1)**
+
+- Homens: `10 × peso (kg) + 6,25 × altura (cm) − 5 × idade (anos) + 5`
+- Mulheres: `10 × peso (kg) + 6,25 × altura (cm) − 5 × idade (anos) − 161`
+
+**Margem de erro:** o app mostra a TMB como faixa **mín–média–máx**, com ±10% em volta do valor da equação. A revisão de Frankenfield et al. (2005) mostrou que a Mifflin-St Jeor é a equação que mais vezes acerta dentro de ±10% do valor medido em laboratório.
+
+**Avisos:** quando a idade está fora de 19 a 78 anos (a população do estudo original), a regra devolve o aviso `AGE_OUTSIDE_STUDY_POPULATION`.
+
+**Exemplos conferidos à mão (estão nos testes)**
+
+| Pessoa                         | Cálculo                   | TMB (média)  | Faixa (±10%)         |
+| ------------------------------ | ------------------------- | ------------ | -------------------- |
+| Homem, 80 kg, 180 cm, 30 anos  | 800 + 1125 − 150 + 5      | 1780 kcal    | 1602 – 1958 kcal     |
+| Mulher, 60 kg, 165 cm, 25 anos | 600 + 1031,25 − 125 − 161 | 1345,25 kcal | 1210,7 – 1479,8 kcal |
+
+**Fontes**
+
+- Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. _Am J Clin Nutr_. 1990;51(2):241-247. doi:[10.1093/ajcn/51.2.241](https://doi.org/10.1093/ajcn/51.2.241)
+- Frankenfield D, Roth-Yousey L, Compher C. Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults: a systematic review. _J Am Diet Assoc_. 2005;105(5):775-789. doi:[10.1016/j.jada.2005.02.005](https://doi.org/10.1016/j.jada.2005.02.005)
+
+**Histórico**
+
+| Versão | Data       | Mudança        |
+| ------ | ---------- | -------------- |
+| v1     | 01/12/2026 | Versão inicial |
+
+---
+
+### `protein-minimum-resistance-training` — Proteína mínima para quem faz musculação
+
+**Valor (v1):** 1,6 g por kg de peso corporal por dia.
+
+**Por quê:** a meta-análise de Morton et al. (2018), com 49 estudos e 1.863 participantes, mostrou que, acima de ~1,62 g/kg/dia de proteína total, não houve ganho adicional de massa livre de gordura com o treino de força. O app usa 1,6 g/kg/dia como **mínimo**.
+
+**Exemplos (estão nos testes)**
+
+| Peso    | Proteína mínima |
+| ------- | --------------- |
+| 62,5 kg | 100 g/dia       |
+| 80 kg   | 128 g/dia       |
+| 100 kg  | 160 g/dia       |
+
+**Fontes**
+
+- Morton RW, Murphy KT, McKellar SR, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. _Br J Sports Med_. 2018;52(6):376-384. doi:[10.1136/bjsports-2017-097608](https://doi.org/10.1136/bjsports-2017-097608)
+
+**Histórico**
+
+| Versão | Data       | Mudança        |
+| ------ | ---------- | -------------- |
+| v1     | 01/12/2026 | Versão inicial |
+
+---
+
+## Regras planejadas (ainda sem código)
+
+Estas regras estão no README e ainda serão implementadas. As fontes abaixo são as indicadas no README e serão revisadas antes de virar código.
+
+| Regra                                         | Valor previsto                                    | Fonte prevista                                                                                        |
+| --------------------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Proteína em déficit calórico                  | 1,8–2,7 g/kg/dia (ou 2,3–3,1 g/kg de massa magra) | Helms et al., 2014 — doi:10.1123/ijsnem.2013-0054; doi:10.1080/17461391.2014.936325                   |
+| Proteína alta em déficit preserva massa magra | 2,4 × 1,2 g/kg                                    | Longland et al., 2016 — doi:10.3945/ajcn.115.119339; Pasiakos et al., 2013 — doi:10.1096/fj.13-230227 |
+| Proteína por refeição e posição geral         | 1,4–2,0 g/kg/dia; 20–40 g por refeição            | Jäger et al., 2017 — doi:10.1186/s12970-017-0177-8                                                    |
+| Ritmo de perda para preservar músculo         | 0,5–1% do peso por semana                         | Helms et al., 2014 — doi:10.1186/1550-2783-11-20                                                      |
+| Déficit conforme % de gordura                 | Mais gordura → déficit pode ser maior             | Aragon et al., 2017 (ISSN Position Stand)                                                             |
+| Energia de 1 kg de gordura                    | ~7.700 kcal                                       | Valor de referência clássico (a revisar com modelos dinâmicos, ex.: Hall et al., 2011)                |
+| Gasto energético total (GET)                  | TMB × fator de atividade                          | A definir                                                                                             |
+
+**Casos que ainda serão pesquisados:** pessoas com obesidade (proteína por massa magra ou peso ajustado), mulheres, idosos, iniciantes × treinados, ganho de massa (superávit), limites mínimos de calorias e ritmos máximos seguros.
+
+## Como adicionar ou mudar uma regra
+
+1. Cadastrar a fonte em `packages/core/src/referencias.ts` (autor, ano, revista, DOI e para que é usada).
+2. Criar o arquivo da regra em `packages/core/src/rules/<id>/v<N>.ts`, com o `meta` (id, versão, título, para quem vale e fontes).
+3. Escrever os testes com exemplos conferidos à mão.
+4. Registrar a regra em `packages/core/src/rules/index.ts`. **Nunca apagar versões antigas.**
+5. Atualizar este documento: tabela "Regras em uso", seção da regra e histórico.
