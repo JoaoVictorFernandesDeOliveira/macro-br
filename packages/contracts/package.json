@@ -1,0 +1,23 @@
+{
+  "name": "@macro-br/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Formatos dos dados do MacroBR (schemas Zod), compartilhados entre a API e o app.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
