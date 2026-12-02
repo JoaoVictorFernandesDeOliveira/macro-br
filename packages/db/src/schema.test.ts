@@ -35,7 +35,7 @@ afterEach(async () => {
 async function criarUsuario() {
   const [user] = await db
     .insert(users)
-    .values({ email: 'exemplo@macrobr.dev', passwordHash: 'hash-de-exemplo' })
+    .values({ email: 'exemplo@macrobr.dev', name: 'Exemplo' })
     .returning();
   if (!user) throw new Error('usuário não criado');
   return user;
@@ -66,6 +66,7 @@ describe('migrations', () => {
     );
 
     expect(result.rows.map((r) => r.table_name)).toEqual([
+      'accounts',
       'assessment_trainings',
       'assessments',
       'consents',
@@ -74,8 +75,10 @@ describe('migrations', () => {
       'meals',
       'measurement_entries',
       'professional_targets',
+      'sessions',
       'targets',
       'users',
+      'verifications',
       'water_entries',
       'weight_entries',
       'workout_entries',
@@ -84,10 +87,11 @@ describe('migrations', () => {
 });
 
 describe('usuários e consentimento (LGPD)', () => {
-  it('cria usuário com tema "system" por padrão', async () => {
+  it('cria usuário com tema "system" por padrão e e-mail não verificado', async () => {
     const user = await criarUsuario();
 
     expect(user.theme).toBe('system');
+    expect(user.emailVerified).toBe(false);
   });
 
   it('não aceita e-mail repetido', async () => {
@@ -408,7 +412,7 @@ describe('excluir conta (LGPD)', () => {
     const user = await criarUsuario();
     const [outro] = await db
       .insert(users)
-      .values({ email: 'outra@macrobr.dev', passwordHash: 'hash' })
+      .values({ email: 'outra@macrobr.dev', name: 'Outra' })
       .returning();
     if (!outro) throw new Error('usuário não criado');
     await db
