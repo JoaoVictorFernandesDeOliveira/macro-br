@@ -1,16 +1,19 @@
 name: CI
 
-# Roda a cada push e a cada pull request na branch main
+# Roda a cada push e a cada pull request na branch main.
+# "workflow_dispatch" deixa rodar à mão pela aba Actions (botão "Run workflow").
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
-# Se um novo push chegar, cancela a execução anterior da mesma branch
+# Cada PR tem o próprio grupo: um push novo na mesma PR cancela a execução antiga dela.
+# No main nada é cancelado: toda versão que entra no main é testada até o fim.
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
