@@ -18,6 +18,7 @@
 - [Stack](#stack)
 - [Arquitetura](#arquitetura)
 - [Roadmap](#roadmap)
+- [Como rodar no seu computador](#como-rodar-no-seu-computador)
 - [Padrões do projeto](#padrões-do-projeto)
 - [Aviso importante](#aviso-importante)
 - [Licença](#licença)
@@ -262,7 +263,7 @@ macro-br/
 
 - [x] **Fase 0 — Planejamento:** README, escopo do MVP, telas (Hoje, Diário, Semanas, Avaliação inicial)
 - [x] **Fase 1 — Base:** monorepo (pnpm + Turborepo), CI, `packages/core` com as primeiras regras versionadas e testes, `referencias.ts`, `packages/contracts`, `docs/regras.md` e primeiros ADRs
-- [ ] **Fase 2 — API e banco:** API em Hono, `packages/db` com Drizzle e migrations, modelo de dados (usuários, preferências e restrições alimentares, alimentos, refeições, atividades, pesagens, dias, semanas com meta da época e versão da regra usada, consentimentos com data/hora e versão dos termos), importação dos dados da planilha
+- [x] **Fase 2 — API e banco:** API em Hono com Better Auth, `packages/db` com Drizzle e migrations, modelo de dados (usuários, consentimentos com data/hora e versão dos termos, avaliações, metas com a versão da regra usada, alimentos da TACO, refeições, pesagens, medidas, água e treinos), resumos do dia e da semana com a meta da época, e exportação dos dados
 - [ ] **Fase 3 — App web + mobile (Expo):** cadastro com consentimento (LGPD), avaliação inicial, Hoje, Diário (refeições, água, atividades, peso e medidas), Semanas, gráficos, Termos de Uso e Política de Privacidade, exportar dados e excluir conta — **MVP**
 - [ ] **Fase 4 — Lembretes e offline:** lembretes opcionais (água, pesagem, refeições) e uso sem internet com sincronização depois
 - [ ] **Fase 5 — IA:** registro em texto livre, chat/coach, exemplo de dia alimentar
@@ -272,6 +273,30 @@ macro-br/
 **Depois do MVP (sem fase definida):** relatório em PDF para levar ao nutricionista ou médico e fotos de progresso.
 
 **Fora do escopo por enquanto:** registro pela câmera (foto do prato ou do rótulo para estimar calorias). Pode voltar depois das fases acima.
+
+## Como rodar no seu computador
+
+Precisa do **Node.js** (versão do arquivo `.nvmrc`) e do **pnpm** (versão do `package.json`).
+
+```bash
+pnpm install   # instala tudo
+pnpm dev       # sobe a API e o app juntos
+```
+
+- **App:** abra <http://localhost:8081> no navegador.
+- **API:** roda em <http://localhost:8787>, com a documentação em <http://localhost:8787/v1/openapi.json>.
+- **Banco:** um PostgreSQL local (PGlite) gravado em `apps/api/.data`, com a base TACO já carregada. Para começar do zero, apague essa pasta.
+
+Outros comandos, todos na raiz:
+
+| Comando | O que faz |
+|---|---|
+| `pnpm test` | Roda os testes de todos os pacotes |
+| `pnpm typecheck` | Confere os tipos do TypeScript |
+| `pnpm lint` | Procura erros comuns no código |
+| `pnpm format` | Formata o código com o Prettier |
+
+---
 
 ## Padrões do projeto
 
