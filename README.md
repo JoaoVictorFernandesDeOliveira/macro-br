@@ -172,6 +172,7 @@ Regras iniciais (a lista completa será montada em `docs/regras.md`, cobrindo to
 | Regra | Valor | Fonte |
 |---|---|---|
 | Taxa metabólica basal (TMB) | Equação de Mifflin-St Jeor | Mifflin et al., 1990 — *Am J Clin Nutr* |
+| Gasto energético diário (GET) | TMB × nível de atividade da rotina (PAL 1,40–2,40) + treinos em METs | FAO/OMS/UNU, 2004 — *Human energy requirements*; Herrmann et al., 2024 — *J Sport Health Sci*, doi:10.1016/j.jshs.2023.10.010 |
 | Proteína mínima para quem treina | ~1,6 g/kg/dia | Morton et al., 2018 — *Br J Sports Med*, doi:10.1136/bjsports-2017-097608 |
 | Proteína em déficit calórico | 1,8–2,7 g/kg/dia (ou 2,3–3,1 g/kg de massa magra) | Helms et al., 2014 — *Int J Sport Nutr Exerc Metab*, doi:10.1123/ijsnem.2013-0054; *Eur J Sport Sci* 2015, doi:10.1080/17461391.2014.936325 |
 | Proteína alta em déficit preserva massa magra | 2,4 × 1,2 g/kg | Longland et al., 2016 — *Am J Clin Nutr*, doi:10.3945/ajcn.115.119339; Pasiakos et al., 2013 — *FASEB J*, doi:10.1096/fj.13-230227 |
