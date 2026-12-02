@@ -205,6 +205,12 @@ describe('documentação', () => {
       '/v1/conta',
       '/v1/eu',
       '/v1/metas-profissional',
+      '/v1/registros',
+      '/v1/registros/agua',
+      '/v1/registros/medidas',
+      '/v1/registros/peso',
+      '/v1/registros/treinos',
+      '/v1/registros/{tipo}/{id}',
     ]);
   });
 });
