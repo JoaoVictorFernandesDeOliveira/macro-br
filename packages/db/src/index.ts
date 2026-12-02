@@ -2,6 +2,13 @@ export * as schema from './schema/index.js';
 export * from './schema/index.js';
 export { deleteUserAccount } from './account.js';
 export {
+  EXPORT_EXCLUDED_TABLES,
+  EXPORT_FORMAT_VERSION,
+  EXPORTED_TABLES,
+  exportUserData,
+  type UserDataExport,
+} from './export.js';
+export {
   normalizeForSearch,
   searchFoods,
   seedTacoFoods,
