@@ -1,5 +1,15 @@
 import { sql } from 'drizzle-orm';
-import { check, date, index, numeric, pgTable, text, timestamp, uuid } from 'drizzle-orm/pg-core';
+import {
+  check,
+  date,
+  index,
+  integer,
+  numeric,
+  pgTable,
+  text,
+  timestamp,
+  uuid,
+} from 'drizzle-orm/pg-core';
 import { foodSourceEnum, mealStatusEnum, mealTypeEnum, preparationEnum } from './enums.js';
 import { users } from './users.js';
 
@@ -68,6 +78,8 @@ export const mealItems = pgTable(
       .references(() => foods.id, { onDelete: 'no action' }),
     quantityGrams: numeric('quantity_grams', { precision: 6, scale: 1, mode: 'number' }).notNull(),
     preparation: preparationEnum('preparation'),
+    /** Ordem do alimento dentro da refeição (0, 1, 2...), na ordem em que foi registrado. */
+    position: integer('position').notNull().default(0),
   },
   (t) => [
     index('meal_items_meal_idx').on(t.mealId),

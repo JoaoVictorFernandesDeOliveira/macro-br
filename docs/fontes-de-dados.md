@@ -38,7 +38,7 @@ Eles devem voltar com a **TBCA** (próxima base a importar) ou podem ser cadastr
 
 ### Margem de erro
 
-A TACO publica **um valor médio** por alimento. A faixa mín–máx de cada refeição será calculada na etapa de refeições, com fonte própria para a variação (modo de preparo, tamanho da porção e erro de estimativa), seguindo a regra do projeto de que nada entra sem fonte.
+A TACO publica **um valor médio** por alimento. Nas refeições, o app mostra calorias e proteína como faixa de ±10%, pela regra [`food-composition-uncertainty`](regras.md#food-composition-uncertainty--margem-de-erro-da-tabela-de-alimentos) (Levine et al., 1987).
 
 ## Busca
 

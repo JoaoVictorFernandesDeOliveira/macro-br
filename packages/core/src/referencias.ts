@@ -55,6 +55,18 @@ export const references = {
       'Proteína mínima para quem faz musculação: acima de ~1,62 g/kg/dia não houve ganho adicional ' +
       'de massa livre de gordura. O app usa 1,6 g/kg/dia como mínimo.',
   },
+  levine1987: {
+    authors: 'Levine JA, Madden AM, Morgan MY',
+    year: 1987,
+    title: 'Validation of a computer based system for assessing dietary intake',
+    journal: 'British Medical Journal (Clinical Research Ed.)',
+    citation: '295(6594):369-372',
+    doi: '10.1136/bmj.295.6594.369',
+    usedFor:
+      'Margem de erro da tabela de alimentos. Mesmo com a comida pesada, o cálculo pela tabela ' +
+      'diferiu da análise do alimento em 9,1% na energia e 8,0% na proteína. Por isso o app mostra ' +
+      'calorias e proteína das refeições como faixa de ±10%.',
+  },
 } as const satisfies Record<string, Reference>;
 
 export type ReferenceId = keyof typeof references;
