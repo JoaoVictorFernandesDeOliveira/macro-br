@@ -13,6 +13,16 @@ Este documento lista todas as regras de cálculo do MacroBR: o que cada uma calc
 
 Veja também a decisão [ADR 0003 — Regras de cálculo versionadas](decisoes/0003-regras-versionadas.md).
 
+## Como os resumos juntam as faixas
+
+Os resumos do dia e da semana (`/v1/resumo/dia` e `/v1/resumo/semana`) não criam regras novas: só juntam as faixas que as regras abaixo já calculam.
+
+- **Saldo do dia = gasto do dia − comido.** Positivo é déficit, negativo é superávit. O mínimo do saldo usa o gasto mínimo e o máximo do comido; o máximo usa o contrário. Assim a faixa nunca fica mais estreita do que a incerteza real.
+- **Só o que foi comido entra no saldo.** Refeições planejadas aparecem separadas.
+- **Dia sem refeição registrada não entra na semana.** Um dia em branco não é um dia de jejum, então ele fica fora do saldo da semana e da média de proteína.
+- **Meta da época:** cada dia usa a meta válida naquela data (a mais recente com `valid_from` até o dia). Antes da primeira avaliação não há gasto calculado, e o saldo fica vazio.
+- **Modo acompanhamento:** o app não calcula gasto nem saldo; mostra o comido ao lado das metas do profissional.
+
 ## Regras em uso
 
 | Regra                                 | Versão | O que calcula                                  | Valor                                         | Para quem                                                                 | Fontes                                          | Código                                                                          |
