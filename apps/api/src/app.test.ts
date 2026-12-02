@@ -215,6 +215,8 @@ describe('documentação', () => {
       '/v1/registros/peso',
       '/v1/registros/treinos',
       '/v1/registros/{tipo}/{id}',
+      '/v1/resumo/dia',
+      '/v1/resumo/semana',
     ]);
   });
 });

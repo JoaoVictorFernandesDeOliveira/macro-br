@@ -83,12 +83,12 @@ export function nutrientsFor(
   };
 }
 
-function round(value: number, decimals: number): number {
+export function round(value: number, decimals: number): number {
   const factor = 10 ** decimals;
   return Math.round(value * factor) / factor;
 }
 
-function roundRange(range: Range, decimals: number): Range {
+export function roundRange(range: Range, decimals: number): Range {
   return {
     min: round(range.min, decimals),
     avg: round(range.avg, decimals),
@@ -100,7 +100,7 @@ function roundRange(range: Range, decimals: number): Range {
  * Soma os itens e aplica a margem de erro da tabela (±10%).
  * O arredondamento é só no fim: kcal inteiro, proteína com 1 casa.
  */
-function totalsFor(items: readonly { kcal: number; proteinGrams: number }[]) {
+export function totalsFor(items: readonly { kcal: number; proteinGrams: number }[]) {
   const sum = items.reduce(
     (acc, i) => ({ kcal: acc.kcal + i.kcal, proteinGrams: acc.proteinGrams + i.proteinGrams }),
     { kcal: 0, proteinGrams: 0 },
