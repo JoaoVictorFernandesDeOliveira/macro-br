@@ -20,6 +20,9 @@ interface DaySummary {
   planned: { kcal: Range; proteinGrams: Range };
   energyExpenditure: Range | null;
   balance: Range | null;
+  calorieTarget: Range | null;
+  remainingKcal: number | null;
+  targetBalance: Range | null;
   protein: { minimumGrams: number | null; remainingGrams: number | null; hit: boolean | null };
   water: { totalMilliliters: number };
   workouts: { totalMinutes: number };
@@ -35,6 +38,8 @@ interface WeekSummary {
   totals: {
     loggedDays: number;
     balance: Range | null;
+    targetBalance: Range | null;
+    estimatedLossKg: Range | null;
     proteinAvgGrams: number | null;
     proteinAvgGramsPerKg: number | null;
     daysProteinHit: number;
@@ -158,6 +163,20 @@ describe('GET /v1/resumo/dia', () => {
     expect(dia.balance).toEqual({ min: 1662, avg: 2290, max: 2969 });
   });
 
+  it('mostra a meta de calorias do objetivo e quanto ainda dá para comer', async () => {
+    await avaliar();
+    await comerSegunda();
+
+    const dia = await resumoDia(SEGUNDA);
+
+    // perder gordura: gasto médio 2921,53 − 880 / 660 / 440
+    expect(dia.calorieTarget).toEqual({ min: 2042, avg: 2262, max: 2482 });
+    // 2261,53 − 632
+    expect(dia.remainingKcal).toBe(1630);
+    // saldo que a meta pede: 440 / 660 / 880
+    expect(dia.targetBalance).toEqual({ min: 440, avg: 660, max: 880 });
+  });
+
   it('mostra quanto falta para a proteína mínima', async () => {
     await avaliar();
     await comerSegunda();
@@ -278,6 +297,10 @@ describe('GET /v1/resumo/semana', () => {
     expect(semana.totals).toEqual({
       loggedDays: 2,
       balance: { min: 3234, avg: 4498, max: 5864 },
+      // meta de 2 dias registrados: 2 × 440 / 660 / 880
+      targetBalance: { min: 880, avg: 1320, max: 1760 },
+      // saldo ÷ 7700 kcal/kg
+      estimatedLossKg: { min: 0.42, avg: 0.58, max: 0.76 },
       proteinAvgGrams: 73.4,
       proteinAvgGramsPerKg: null,
       daysProteinHit: 1,
@@ -318,6 +341,8 @@ describe('GET /v1/resumo/semana', () => {
     expect(semana.totals).toEqual({
       loggedDays: 0,
       balance: null,
+      targetBalance: null,
+      estimatedLossKg: null,
       proteinAvgGrams: null,
       proteinAvgGramsPerKg: null,
       daysProteinHit: 0,

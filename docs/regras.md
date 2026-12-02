@@ -21,16 +21,19 @@ Os resumos do dia e da semana (`/v1/resumo/dia` e `/v1/resumo/semana`) não cria
 - **Só o que foi comido entra no saldo.** Refeições planejadas aparecem separadas.
 - **Dia sem refeição registrada não entra na semana.** Um dia em branco não é um dia de jejum, então ele fica fora do saldo da semana e da média de proteína.
 - **Meta da época:** cada dia usa a meta válida naquela data (a mais recente com `valid_from` até o dia). Antes da primeira avaliação não há gasto calculado, e o saldo fica vazio.
+- **Meta do dia × resultado:** o resumo mostra a meta de calorias (`calorie-target-by-goal`), quanto ainda dá para comer até a meta média e o saldo que a meta pede (gasto médio − meta). Na semana, soma o saldo pedido dos dias registrados, para mostrar "Meta: déficit X → Resultado: Y".
+- **Peso estimado da semana:** saldo da semana ÷ 7.700 kcal/kg. É só uma estimativa (ver Hall, 2008, na regra `calorie-target-by-goal`); a balança é que confirma.
 - **Modo acompanhamento:** o app não calcula gasto nem saldo; mostra o comido ao lado das metas do profissional.
 
 ## Regras em uso
 
-| Regra                                 | Versão | O que calcula                                  | Valor                                         | Para quem                                                                 | Fontes                                          | Código                                                                          |
-| ------------------------------------- | ------ | ---------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------- |
-| `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia       | Equação de Mifflin-St Jeor, com faixa de ±10% | Adultos saudáveis (estudo com pessoas de 19 a 78 anos)                    | Mifflin et al., 1990; Frankenfield et al., 2005 | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
-| `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia               | 1,6 g/kg/dia                                  | Adultos saudáveis que fazem musculação                                    | Morton et al., 2018                             | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
-| `food-composition-uncertainty`        | v1     | Faixa das calorias e da proteína das refeições | ±10% em volta do valor da tabela              | Refeições calculadas pela tabela de alimentos, com a quantidade em gramas | Levine et al., 1987                             | [`v1.ts`](../packages/core/src/rules/food-composition-uncertainty/v1.ts)        |
-| `tdee-factorial`                      | v1     | Gasto energético diário (GET), em kcal/dia     | TMB × PAL da rotina + treinos em METs         | Adultos saudáveis (METs medidos em pessoas de 19 a 59 anos)               | FAO/OMS/UNU, 2004; Herrmann et al., 2024        | [`v1.ts`](../packages/core/src/rules/tdee-factorial/v1.ts)                      |
+| Regra                                 | Versão | O que calcula                                  | Valor                                                                                           | Para quem                                                                 | Fontes                                                                         | Código                                                                          |
+| ------------------------------------- | ------ | ---------------------------------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia       | Equação de Mifflin-St Jeor, com faixa de ±10%                                                   | Adultos saudáveis (estudo com pessoas de 19 a 78 anos)                    | Mifflin et al., 1990; Frankenfield et al., 2005                                | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
+| `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia               | 1,6 g/kg/dia                                                                                    | Adultos saudáveis que fazem musculação                                    | Morton et al., 2018                                                            | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
+| `food-composition-uncertainty`        | v1     | Faixa das calorias e da proteína das refeições | ±10% em volta do valor da tabela                                                                | Refeições calculadas pela tabela de alimentos, com a quantidade em gramas | Levine et al., 1987                                                            | [`v1.ts`](../packages/core/src/rules/food-composition-uncertainty/v1.ts)        |
+| `tdee-factorial`                      | v1     | Gasto energético diário (GET), em kcal/dia     | TMB × PAL da rotina + treinos em METs                                                           | Adultos saudáveis (METs medidos em pessoas de 19 a 59 anos)               | FAO/OMS/UNU, 2004; Herrmann et al., 2024                                       | [`v1.ts`](../packages/core/src/rules/tdee-factorial/v1.ts)                      |
+| `calorie-target-by-goal`              | v1     | Meta de calorias por dia, pelo objetivo        | Perder: 0,5–1% do peso/semana; ganhar: +10–20%; recomposição: gasto −250 a gasto; manter: gasto | Adultos saudáveis (estudos com quem faz musculação)                       | Helms et al., 2014; Hall, 2008; Iraki et al., 2019; Vargas-Molina et al., 2026 | [`v1.ts`](../packages/core/src/rules/calorie-target-by-goal/v1.ts)              |
 
 ---
 
@@ -184,6 +187,50 @@ Estas regras estão no README e ainda serão implementadas. As fontes abaixo sã
 
 - FAO, WHO, UNU. _Human energy requirements: report of a Joint FAO/WHO/UNU Expert Consultation_. FAO Food and Nutrition Technical Report Series 1. Roma: FAO; 2004. Seção 5.3, Tabela 5.3. <https://www.fao.org/4/y5686e/y5686e00.htm>
 - Herrmann SD, Willis EA, Ainsworth BE, et al. 2024 Adult Compendium of Physical Activities: a third update of the energy costs of human activities. _J Sport Health Sci_. 2024;13(1):6-12. doi:[10.1016/j.jshs.2023.10.010](https://doi.org/10.1016/j.jshs.2023.10.010) — valores em <https://pacompendium.com>
+
+**Histórico**
+
+| Versão | Data       | Mudança        |
+| ------ | ---------- | -------------- |
+| v1     | 02/12/2026 | Versão inicial |
+
+---
+
+### `calorie-target-by-goal` — Meta de calorias por objetivo
+
+**Valor (v1):** parte do gasto do dia médio (`tdee-factorial`) e aplica o que o estudo de cada objetivo recomenda.
+
+| Objetivo       | Meta de calorias por dia                                    | Fonte                          |
+| -------------- | ----------------------------------------------------------- | ------------------------------ |
+| Perder gordura | Gasto − déficit para perder **0,5 a 1% do peso por semana** | Helms et al., 2014; Hall, 2008 |
+| Ganhar massa   | Gasto **+10 a 20%**                                         | Iraki et al., 2019             |
+| Recomposição   | Do gasto até **250 kcal abaixo** dele                       | Vargas-Molina et al., 2026     |
+| Manter         | O próprio gasto                                             | —                              |
+
+**Déficit para perder gordura:** `% do peso × peso (kg) × 7.700 kcal/kg ÷ 7 dias`. Helms et al. (2014) recomendam perder cerca de 0,5 a 1% do peso por semana para preservar o músculo. A conversão usa a regra clássica de ~7.700 kcal por kg. Hall (2008) mostrou que essa regra funciona bem para quem tem mais gordura (acima de ~30 kg de gordura), mas superestima o déficit necessário para quem tem pouca. Por isso o app trata a perda prevista como estimativa: o gasto adaptativo da Fase 7 vai corrigir a meta pelo peso real.
+
+**Ganhar massa:** Iraki et al. (2019) recomendam um superávit de ~10 a 20%, mirando ganhar 0,25 a 0,5% do peso por semana (quem já treina há anos deve ficar no lado mais baixo).
+
+**Recomposição:** Vargas-Molina et al. (2026) compararam, em quem já treinava musculação, comer no nível do gasto e um déficit moderado de 250 kcal/dia, ambos com proteína alta (2,5 g/kg/dia). Os dois grupos perderam gordura e ganharam massa magra. A faixa do app vai de um ao outro.
+
+**O que a faixa significa aqui:** nas outras regras, a faixa é incerteza. Nesta, é a margem que o estudo recomenda (ex.: perder mais devagar ou mais rápido), sempre em volta do gasto médio. A incerteza do gasto aparece no saldo do dia.
+
+**Exemplo (está nos testes):** homem, 80 kg, gasto médio ≈ 2.921,5 kcal, quer perder gordura.
+
+| Ritmo               | Perda por semana | Déficit por dia            | Meta de calorias |
+| ------------------- | ---------------- | -------------------------- | ---------------- |
+| 0,5% (mais devagar) | 0,4 kg           | 0,4 × 7.700 ÷ 7 = 440 kcal | ≈ 2.482 kcal     |
+| 0,75% (média)       | 0,6 kg           | 660 kcal                   | ≈ 2.262 kcal     |
+| 1% (mais rápido)    | 0,8 kg           | 880 kcal                   | ≈ 2.042 kcal     |
+
+**Ainda não coberto (próximas versões):** um piso de segurança para metas muito baixas e o ajuste por % de gordura (Aragon et al., 2017). Os dois precisam de fonte própria.
+
+**Fontes**
+
+- Helms ER, Aragon AA, Fitschen PJ. Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation. _J Int Soc Sports Nutr_. 2014;11:20. doi:[10.1186/1550-2783-11-20](https://doi.org/10.1186/1550-2783-11-20)
+- Hall KD. What is the required energy deficit per unit weight loss? _Int J Obes_. 2008;32(3):573-576. doi:[10.1038/sj.ijo.0803720](https://doi.org/10.1038/sj.ijo.0803720)
+- Iraki J, Fitschen P, Espinar S, Helms E. Nutrition recommendations for bodybuilders in the off-season: a narrative review. _Sports_. 2019;7(7):154. doi:[10.3390/sports7070154](https://doi.org/10.3390/sports7070154)
+- Vargas-Molina S, et al. Comparison of two nutritional protocols in body re-composition of resistance-trained participants. _Eur J Appl Physiol_. 2026;126:4019-4030. doi:[10.1007/s00421-026-06209-6](https://doi.org/10.1007/s00421-026-06209-6)
 
 **Histórico**
 

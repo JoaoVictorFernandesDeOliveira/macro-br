@@ -1,0 +1,1 @@
+ALTER TYPE "public"."target_metric" ADD VALUE 'intake_kcal' BEFORE 'protein_g';

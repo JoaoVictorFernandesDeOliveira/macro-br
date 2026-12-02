@@ -8,6 +8,7 @@ import {
 } from '@macro-br/contracts';
 import {
   bmrMifflinStJeorV1,
+  calorieTargetByGoalV1,
   formatReference,
   proteinMinimumResistanceTrainingV1,
   RULES,
@@ -20,7 +21,7 @@ import { requireSession } from '../require-session.js';
 import { todayInBrazil } from '../today.js';
 import type { AppEnv } from '../types.js';
 
-type Metric = 'bmr_kcal' | 'energy_kcal' | 'protein_g';
+type Metric = 'bmr_kcal' | 'energy_kcal' | 'intake_kcal' | 'protein_g' | 'weekly_loss_kg';
 
 interface CalculatedTarget {
   metric: Metric;
@@ -68,6 +69,19 @@ export function calculateTargets(assessment: Assessment): {
   });
   warnings.push(...tdee.warnings);
 
+  /* Quanto comer, pelo objetivo (déficit, superávit, recomposição ou manutenção). */
+  const intake = calorieTargetByGoalV1({
+    energyExpenditure: tdee.value.total,
+    weightKg: assessment.weightKg,
+    goal: assessment.goal,
+  });
+  const intakeRule = { ruleId: intake.rule.id, ruleVersion: intake.rule.version };
+  result.push({ metric: 'intake_kcal', ...intake.value.kcal, ...intakeRule });
+  if (intake.value.weeklyLossKg) {
+    result.push({ metric: 'weekly_loss_kg', ...intake.value.weeklyLossKg, ...intakeRule });
+  }
+  warnings.push(...intake.warnings);
+
   /* A regra de proteína mínima (Morton et al., 2018) vale para quem faz musculação. */
   if (assessment.trainings.some((t) => t.type === 'resistance')) {
     const protein = proteinMinimumResistanceTrainingV1({ weightKg: assessment.weightKg });
@@ -95,7 +109,7 @@ function explainRule(ruleId: string, ruleVersion: number) {
 }
 
 const targetResponse = z.object({
-  metric: z.enum(['bmr_kcal', 'energy_kcal', 'protein_g', 'weekly_loss_kg']),
+  metric: z.enum(['bmr_kcal', 'energy_kcal', 'intake_kcal', 'protein_g', 'weekly_loss_kg']),
   min: z.number(),
   avg: z.number(),
   max: z.number(),

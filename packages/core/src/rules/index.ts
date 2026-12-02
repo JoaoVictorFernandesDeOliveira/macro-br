@@ -1,10 +1,19 @@
 import type { RuleMeta } from '../types.js';
 import { meta as bmrMifflinStJeorV1Meta } from './bmr-mifflin-st-jeor/v1.js';
+import { meta as calorieTargetByGoalV1Meta } from './calorie-target-by-goal/v1.js';
 import { meta as foodCompositionUncertaintyV1Meta } from './food-composition-uncertainty/v1.js';
 import { meta as proteinMinimumResistanceTrainingV1Meta } from './protein-minimum-resistance-training/v1.js';
 import { meta as tdeeFactorialV1Meta } from './tdee-factorial/v1.js';
 
 export { bmrMifflinStJeorV1, type BmrInput } from './bmr-mifflin-st-jeor/v1.js';
+export {
+  calorieTargetByGoalV1,
+  KCAL_PER_KG,
+  kgFromEnergyBalance,
+  type CalorieTarget,
+  type CalorieTargetInput,
+  type Goal,
+} from './calorie-target-by-goal/v1.js';
 export {
   foodCompositionUncertaintyV1,
   type FoodCompositionInput,
@@ -37,4 +46,5 @@ export const RULES: readonly RuleMeta[] = [
   proteinMinimumResistanceTrainingV1Meta,
   foodCompositionUncertaintyV1Meta,
   tdeeFactorialV1Meta,
+  calorieTargetByGoalV1Meta,
 ];
