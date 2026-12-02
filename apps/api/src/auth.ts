@@ -1,5 +1,6 @@
 import type { Database } from '@macro-br/db';
 import { accounts, sessions, users, verifications } from '@macro-br/db';
+import { MIN_PASSWORD_LENGTH } from '@macro-br/contracts';
 import { betterAuth } from 'better-auth';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 
@@ -12,9 +13,6 @@ export interface AuthConfig {
   /** Endereços do app que podem chamar a API (web e Expo). */
   trustedOrigins: string[];
 }
-
-/** Tamanho mínimo da senha. */
-export const MIN_PASSWORD_LENGTH = 8;
 
 /**
  * Autenticação com Better Auth (ver ADR 0007).

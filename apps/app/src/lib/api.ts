@@ -34,8 +34,18 @@ export async function apiFetch<T>(
   });
 
   if (!res.ok) {
-    const body = (await res.json().catch(() => ({}))) as { error?: string; message?: string };
-    throw new ApiError(res.status, body.error ?? 'erro', body.message ?? `Erro ${res.status}`);
+    const body = (await res.json().catch(() => ({}))) as {
+      error?: string;
+      code?: string;
+      message?: string;
+      issues?: { path: string; message: string }[];
+    };
+    /* A API do MacroBR manda "error"; o Better Auth (login) manda "code". */
+    throw new ApiError(
+      res.status,
+      body.error ?? body.code ?? 'erro',
+      body.issues?.[0]?.message ?? body.message ?? `Erro ${res.status}`,
+    );
   }
   if (res.status === 204) return undefined as T;
   return (await res.json()) as T;

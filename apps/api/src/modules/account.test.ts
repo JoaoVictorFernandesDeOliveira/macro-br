@@ -1,4 +1,4 @@
-import type { Assessment } from '@macro-br/contracts';
+import { CURRENT_TERMS_VERSION, type Assessment } from '@macro-br/contracts';
 import { accounts, seedTacoFoods, sessions } from '@macro-br/db';
 import type { TestDb } from '@macro-br/db/testing';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -69,7 +69,7 @@ describe('GET /v1/conta/exportar', () => {
     expect(await res.json()).toMatchObject({
       format: 'macrobr-export',
       account: { email: 'exemplo@macrobr.dev', name: 'Exemplo' },
-      consents: [{ termsVersion: '2026-12-01', acceptedHealthData: true }],
+      consents: [{ termsVersion: CURRENT_TERMS_VERSION, acceptedHealthData: true }],
       assessments: [{ goal: 'lose_fat', trainings: [{ type: 'resistance' }] }],
       meals: [{ items: [{ foodId: 'taco:3', foodName: 'Arroz, tipo 1, cozido' }] }],
       water: [{ milliliters: 500 }],
