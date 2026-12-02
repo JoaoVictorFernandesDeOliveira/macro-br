@@ -11,6 +11,7 @@ import {
   formatReference,
   proteinMinimumResistanceTrainingV1,
   RULES,
+  tdeeFactorialV1,
   type WarningCode,
 } from '@macro-br/core';
 import { assessments, assessmentTrainings, professionalTargets, targets } from '@macro-br/db';
@@ -19,7 +20,7 @@ import { requireSession } from '../require-session.js';
 import { todayInBrazil } from '../today.js';
 import type { AppEnv } from '../types.js';
 
-type Metric = 'bmr_kcal' | 'protein_g';
+type Metric = 'bmr_kcal' | 'energy_kcal' | 'protein_g';
 
 interface CalculatedTarget {
   metric: Metric;
@@ -51,6 +52,22 @@ export function calculateTargets(assessment: Assessment): {
   ];
   const warnings = [...bmr.warnings];
 
+  /* Gasto do dia: rotina (FAO/OMS/UNU, 2004) + treinos (Compendium 2024). */
+  const tdee = tdeeFactorialV1({
+    bmr: bmr.value,
+    weightKg: assessment.weightKg,
+    ageYears: assessment.ageYears,
+    dailyRoutine: assessment.dailyRoutine,
+    trainings: assessment.trainings,
+  });
+  result.push({
+    metric: 'energy_kcal',
+    ...tdee.value.total,
+    ruleId: tdee.rule.id,
+    ruleVersion: tdee.rule.version,
+  });
+  warnings.push(...tdee.warnings);
+
   /* A regra de proteína mínima (Morton et al., 2018) vale para quem faz musculação. */
   if (assessment.trainings.some((t) => t.type === 'resistance')) {
     const protein = proteinMinimumResistanceTrainingV1({ weightKg: assessment.weightKg });
@@ -66,7 +83,8 @@ export function calculateTargets(assessment: Assessment): {
     warnings.push(...protein.warnings);
   }
 
-  return { targets: result, warnings };
+  /* O mesmo aviso pode vir de duas regras (ex.: idade fora da TMB e do Compendium). */
+  return { targets: result, warnings: [...new Set(warnings)] };
 }
 
 /** Título e fontes de uma regra, para a tela "Por que esse valor?". */

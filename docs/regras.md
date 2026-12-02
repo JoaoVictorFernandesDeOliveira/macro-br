@@ -20,6 +20,7 @@ Veja também a decisão [ADR 0003 — Regras de cálculo versionadas](decisoes/0
 | `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia       | Equação de Mifflin-St Jeor, com faixa de ±10% | Adultos saudáveis (estudo com pessoas de 19 a 78 anos)                    | Mifflin et al., 1990; Frankenfield et al., 2005 | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
 | `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia               | 1,6 g/kg/dia                                  | Adultos saudáveis que fazem musculação                                    | Morton et al., 2018                             | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
 | `food-composition-uncertainty`        | v1     | Faixa das calorias e da proteína das refeições | ±10% em volta do valor da tabela              | Refeições calculadas pela tabela de alimentos, com a quantidade em gramas | Levine et al., 1987                             | [`v1.ts`](../packages/core/src/rules/food-composition-uncertainty/v1.ts)        |
+| `tdee-factorial`                      | v1     | Gasto energético diário (GET), em kcal/dia     | TMB × PAL da rotina + treinos em METs         | Adultos saudáveis (METs medidos em pessoas de 19 a 59 anos)               | FAO/OMS/UNU, 2004; Herrmann et al., 2024        | [`v1.ts`](../packages/core/src/rules/tdee-factorial/v1.ts)                      |
 
 ---
 
@@ -125,6 +126,54 @@ Estas regras estão no README e ainda serão implementadas. As fontes abaixo sã
 
 - Levine JA, Madden AM, Morgan MY. Validation of a computer based system for assessing dietary intake. _Br Med J (Clin Res Ed)_. 1987;295(6594):369-372. doi:[10.1136/bmj.295.6594.369](https://doi.org/10.1136/bmj.295.6594.369)
 - Chiplonkar SA, Agte VV. Extent of error in estimating nutrient intakes from food tables versus laboratory estimates of cooked foods. _Asia Pac J Clin Nutr_. 2007;16(2):227-239. (fonte complementar)
+
+**Histórico**
+
+| Versão | Data       | Mudança        |
+| ------ | ---------- | -------------- |
+| v1     | 02/12/2026 | Versão inicial |
+
+---
+
+### `tdee-factorial` — Gasto energético diário (GET)
+
+**Método (v1):** fatorial, em duas partes somadas.
+
+1. **Rotina, sem os treinos:** `TMB × PAL`. O PAL (nível de atividade física) vem da Tabela 5.3 do relatório da FAO/OMS/UNU (2004):
+
+   | Rotina no app                 | Categoria da FAO             | PAL       | Média usada |
+   | ----------------------------- | ---------------------------- | --------- | ----------- |
+   | Maior parte do tempo sentado  | Sedentária ou atividade leve | 1,40–1,69 | 1,545       |
+   | Parte do dia em pé ou andando | Ativa ou moderadamente ativa | 1,70–1,99 | 1,845       |
+   | Muito ativo (trabalho pesado) | Vigorosa ou muito ativa      | 2,00–2,40 | 2,20        |
+
+2. **Treinos:** gasto líquido pelo 2024 Adult Compendium of Physical Activities: `(MET − 1) × peso (kg) × horas por semana ÷ 7`. Tira 1 MET porque o repouso já está contado na TMB.
+
+   | Treino     | MET (mín–máx) | Média usada | Atividades do Compendium                                                    |
+   | ---------- | ------------- | ----------- | --------------------------------------------------------------------------- |
+   | Musculação | 3,5–6,0       | 4,75        | 02054 (várias séries de 8–15 repetições) a 02050 (vigoroso, fisiculturismo) |
+   | Cardio     | 5,0–9,0       | 7,0         | 02048 (elíptico, moderado) a 02049 (elíptico, vigoroso)                     |
+   | Esporte    | 3,0–9,5       | 6,25        | 15720 (vôlei recreativo) a 15605 (futebol competitivo)                      |
+
+**Faixa:** o mínimo usa a TMB mínima, o PAL mínimo e o MET mínimo; o máximo usa os máximos. A faixa fica larga de propósito, porque junta três incertezas (TMB, rotina e intensidade do treino). A média é o ponto do meio de cada faixa. Na Fase 7, o gasto adaptativo (com o peso real ao longo das semanas) vai estreitar essa faixa.
+
+**Por que não contar o treino duas vezes:** a FAO diz que uma hora de exercício moderado a vigoroso por dia leva uma pessoa sedentária (PAL ~1,55) para a categoria moderadamente ativa (~1,75). Por isso a rotina é escolhida **sem os treinos**, e eles entram separados.
+
+**Avisos:** quem treina e tem mais de 59 anos recebe `AGE_OUTSIDE_STUDY_POPULATION`, porque o Compendium 2024 para adultos tirou os dados de pessoas com 60 anos ou mais (existe um Compendium próprio para idosos, que pode virar uma versão nova da regra).
+
+**Exemplo (está nos testes):** homem, 80 kg, 180 cm, 30 anos, maior parte do tempo sentado, musculação 4x por semana de 60 min.
+
+| Parte                  | Mínimo                   | Média                     | Máximo                   |
+| ---------------------- | ------------------------ | ------------------------- | ------------------------ |
+| TMB                    | 1602                     | 1780                      | 1958                     |
+| Rotina (TMB × PAL)     | 1602 × 1,40 = 2242,8     | 1780 × 1,545 = 2750,1     | 1958 × 1,69 = 3309,0     |
+| Musculação (por dia)   | 2,5 × 80 × 4 ÷ 7 = 114,3 | 3,75 × 80 × 4 ÷ 7 = 171,4 | 5,0 × 80 × 4 ÷ 7 = 228,6 |
+| **Gasto do dia (GET)** | **≈ 2357 kcal**          | **≈ 2922 kcal**           | **≈ 3538 kcal**          |
+
+**Fontes**
+
+- FAO, WHO, UNU. _Human energy requirements: report of a Joint FAO/WHO/UNU Expert Consultation_. FAO Food and Nutrition Technical Report Series 1. Roma: FAO; 2004. Seção 5.3, Tabela 5.3. <https://www.fao.org/4/y5686e/y5686e00.htm>
+- Herrmann SD, Willis EA, Ainsworth BE, et al. 2024 Adult Compendium of Physical Activities: a third update of the energy costs of human activities. _J Sport Health Sci_. 2024;13(1):6-12. doi:[10.1016/j.jshs.2023.10.010](https://doi.org/10.1016/j.jshs.2023.10.010) — valores em <https://pacompendium.com>
 
 **Histórico**
 

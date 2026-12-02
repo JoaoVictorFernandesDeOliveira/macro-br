@@ -49,16 +49,25 @@ afterEach(async () => {
 });
 
 describe('calculateTargets', () => {
-  it('calcula TMB e proteína mínima para quem faz musculação', () => {
+  it('calcula TMB, gasto do dia e proteína mínima para quem faz musculação', () => {
     const { targets: t } = calculateTargets(exemplo);
 
-    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal', 'protein_g']);
+    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal', 'energy_kcal', 'protein_g']);
+  });
+
+  it('gasto do dia: TMB × PAL da rotina + musculação 4x de 60 min', () => {
+    const energy = calculateTargets(exemplo).targets.find((x) => x.metric === 'energy_kcal');
+
+    expect(energy).toMatchObject({ ruleId: 'tdee-factorial', ruleVersion: 1 });
+    expect(energy?.min).toBeCloseTo(1602 * 1.4 + (2.5 * 80 * 4) / 7, 6);
+    expect(energy?.avg).toBeCloseTo(1780 * 1.545 + (3.75 * 80 * 4) / 7, 6);
+    expect(energy?.max).toBeCloseTo(1958 * 1.69 + (5 * 80 * 4) / 7, 6);
   });
 
   it('sem musculação, não aplica a regra de proteína para musculação', () => {
     const { targets: t } = calculateTargets({ ...exemplo, trainings: [] });
 
-    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal']);
+    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal', 'energy_kcal']);
   });
 
   it('com condição de saúde, não calcula nenhuma meta', () => {
@@ -85,13 +94,20 @@ describe('POST /v1/avaliacao', () => {
     const protein = body.targets.find((t) => t.metric === 'protein_g');
     expect(protein?.avg).toBeCloseTo(128, 6);
     expect(protein?.why.references[0]).toContain('doi:10.1136/bjsports-2017-097608');
+
+    const energy = body.targets.find((t) => t.metric === 'energy_kcal');
+    expect(energy?.avg).toBeCloseTo(1780 * 1.545 + 1200 / 7, 6);
+    expect(energy?.why.references).toEqual([
+      expect.stringContaining('https://www.fao.org/'),
+      expect.stringContaining('doi:10.1016/j.jshs.2023.10.010'),
+    ]);
   });
 
   it('guarda as metas no banco com a regra, a versão e a data de hoje', async () => {
     await request(app, 'POST', '/v1/avaliacao', exemplo, cookie);
 
     const rows = await db.select().from(targets);
-    expect(rows).toHaveLength(2);
+    expect(rows).toHaveLength(3);
     expect(rows.every((r) => r.validFrom === todayInBrazil())).toBe(true);
     expect(rows.find((r) => r.metric === 'bmr_kcal')).toMatchObject({
       ruleId: 'bmr-mifflin-st-jeor',
