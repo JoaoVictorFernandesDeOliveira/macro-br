@@ -173,6 +173,7 @@ Regras iniciais (a lista completa será montada em `docs/regras.md`, cobrindo to
 |---|---|---|
 | Taxa metabólica basal (TMB) | Equação de Mifflin-St Jeor | Mifflin et al., 1990 — *Am J Clin Nutr* |
 | Gasto energético diário (GET) | TMB × nível de atividade da rotina (PAL 1,40–2,40) + treinos em METs | FAO/OMS/UNU, 2004 — *Human energy requirements*; Herrmann et al., 2024 — *J Sport Health Sci*, doi:10.1016/j.jshs.2023.10.010 |
+| Meta de calorias por objetivo | Perder: 0,5–1% do peso/semana; ganhar: +10–20%; recomposição: gasto −250 kcal a gasto | Helms et al., 2014; Iraki et al., 2019 — *Sports*, doi:10.3390/sports7070154; Vargas-Molina et al., 2026 — *Eur J Appl Physiol*, doi:10.1007/s00421-026-06209-6 |
 | Proteína mínima para quem treina | ~1,6 g/kg/dia | Morton et al., 2018 — *Br J Sports Med*, doi:10.1136/bjsports-2017-097608 |
 | Proteína em déficit calórico | 1,8–2,7 g/kg/dia (ou 2,3–3,1 g/kg de massa magra) | Helms et al., 2014 — *Int J Sport Nutr Exerc Metab*, doi:10.1123/ijsnem.2013-0054; *Eur J Sport Sci* 2015, doi:10.1080/17461391.2014.936325 |
 | Proteína alta em déficit preserva massa magra | 2,4 × 1,2 g/kg | Longland et al., 2016 — *Am J Clin Nutr*, doi:10.3945/ajcn.115.119339; Pasiakos et al., 2013 — *FASEB J*, doi:10.1096/fj.13-230227 |
@@ -180,7 +181,7 @@ Regras iniciais (a lista completa será montada em `docs/regras.md`, cobrindo to
 | Ritmo de perda para preservar músculo | 0,5–1% do peso por semana | Helms et al., 2014 — *J Int Soc Sports Nutr*, doi:10.1186/1550-2783-11-20 |
 | Déficit conforme % de gordura | Mais gordura → déficit pode ser maior | Aragon et al., 2017 — ISSN Position Stand: diets and body composition |
 | Margem de erro da tabela de alimentos | ±10% nas calorias e na proteína das refeições | Levine et al., 1987 — *BMJ*, doi:10.1136/bmj.295.6594.369 |
-| Energia de 1 kg de gordura | ~7.700 kcal | Valor de referência clássico (a revisar com modelos dinâmicos, ex.: Hall et al., 2011) |
+| Energia de 1 kg de gordura | ~7.700 kcal (só como estimativa) | Hall, 2008 — *Int J Obes*, doi:10.1038/sj.ijo.0803720 (mostra que a regra superestima o déficit para quem tem pouca gordura) |
 
 Casos que ainda serão pesquisados e documentados: pessoas com obesidade (proteína por massa magra ou peso ajustado), mulheres, idosos, iniciantes × treinados, ganho de massa (superávit), limites mínimos de calorias e ritmos máximos seguros.
 

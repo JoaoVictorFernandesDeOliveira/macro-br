@@ -48,6 +48,8 @@ export const foodSourceEnum = pgEnum('food_source', [
 export const targetMetricEnum = pgEnum('target_metric', [
   'bmr_kcal',
   'energy_kcal',
+  /** Meta de calorias para comer por dia (pelo objetivo). */
+  'intake_kcal',
   'protein_g',
   'weekly_loss_kg',
 ]);

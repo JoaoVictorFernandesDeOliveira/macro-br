@@ -52,7 +52,39 @@ describe('calculateTargets', () => {
   it('calcula TMB, gasto do dia e proteína mínima para quem faz musculação', () => {
     const { targets: t } = calculateTargets(exemplo);
 
-    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal', 'energy_kcal', 'protein_g']);
+    expect(t.map((x) => x.metric)).toEqual([
+      'bmr_kcal',
+      'energy_kcal',
+      'intake_kcal',
+      'weekly_loss_kg',
+      'protein_g',
+    ]);
+  });
+
+  it('meta de calorias para perder gordura: gasto médio − 440 a 880 kcal (0,4–0,8 kg/semana)', () => {
+    const t = calculateTargets(exemplo).targets;
+    const get = 1780 * 1.545 + 1200 / 7;
+
+    expect(t.find((x) => x.metric === 'intake_kcal')).toMatchObject({
+      ruleId: 'calorie-target-by-goal',
+      ruleVersion: 1,
+    });
+    const intake = t.find((x) => x.metric === 'intake_kcal');
+    expect(intake?.min).toBeCloseTo(get - 880, 6);
+    expect(intake?.avg).toBeCloseTo(get - 660, 6);
+    expect(intake?.max).toBeCloseTo(get - 440, 6);
+    const loss = t.find((x) => x.metric === 'weekly_loss_kg');
+    expect(loss?.avg).toBeCloseTo(0.6, 6);
+  });
+
+  it('outros objetivos não têm meta de perda semanal', () => {
+    const t = calculateTargets({ ...exemplo, goal: 'gain_muscle' }).targets;
+
+    expect(t.map((x) => x.metric)).not.toContain('weekly_loss_kg');
+    expect(t.find((x) => x.metric === 'intake_kcal')?.avg).toBeCloseTo(
+      (1780 * 1.545 + 1200 / 7) * 1.15,
+      6,
+    );
   });
 
   it('gasto do dia: TMB × PAL da rotina + musculação 4x de 60 min', () => {
@@ -67,7 +99,12 @@ describe('calculateTargets', () => {
   it('sem musculação, não aplica a regra de proteína para musculação', () => {
     const { targets: t } = calculateTargets({ ...exemplo, trainings: [] });
 
-    expect(t.map((x) => x.metric)).toEqual(['bmr_kcal', 'energy_kcal']);
+    expect(t.map((x) => x.metric)).toEqual([
+      'bmr_kcal',
+      'energy_kcal',
+      'intake_kcal',
+      'weekly_loss_kg',
+    ]);
   });
 
   it('com condição de saúde, não calcula nenhuma meta', () => {
@@ -107,7 +144,7 @@ describe('POST /v1/avaliacao', () => {
     await request(app, 'POST', '/v1/avaliacao', exemplo, cookie);
 
     const rows = await db.select().from(targets);
-    expect(rows).toHaveLength(3);
+    expect(rows).toHaveLength(5);
     expect(rows.every((r) => r.validFrom === todayInBrazil())).toBe(true);
     expect(rows.find((r) => r.metric === 'bmr_kcal')).toMatchObject({
       ruleId: 'bmr-mifflin-st-jeor',

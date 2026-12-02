@@ -91,6 +91,53 @@ export const references = {
     usedFor:
       'Gasto dos treinos em METs (musculação, cardio e esporte). Medido em adultos de 19 a 59 anos.',
   },
+  helms2014: {
+    authors: 'Helms ER, Aragon AA, Fitschen PJ',
+    year: 2014,
+    title:
+      'Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation',
+    journal: 'Journal of the International Society of Sports Nutrition',
+    citation: '11:20',
+    doi: '10.1186/1550-2783-11-20',
+    usedFor:
+      'Ritmo de perda de peso: 0,5 a 1% do peso por semana para preservar o músculo. ' +
+      'Define o déficit da meta de calorias para quem quer perder gordura.',
+  },
+  iraki2019: {
+    authors: 'Iraki J, Fitschen P, Espinar S, Helms E',
+    year: 2019,
+    title: 'Nutrition recommendations for bodybuilders in the off-season: a narrative review',
+    journal: 'Sports',
+    citation: '7(7):154',
+    doi: '10.3390/sports7070154',
+    usedFor:
+      'Superávit para ganhar massa: cerca de 10 a 20% acima do gasto, mirando ganhar ' +
+      '0,25 a 0,5% do peso por semana.',
+  },
+  vargasMolina2026: {
+    authors: 'Vargas-Molina S, et al.',
+    year: 2026,
+    title:
+      'Comparison of two nutritional protocols in body re-composition of resistance-trained participants',
+    journal: 'European Journal of Applied Physiology',
+    citation: '126:4019-4030',
+    doi: '10.1007/s00421-026-06209-6',
+    usedFor:
+      'Recomposição corporal: tanto comer no nível do gasto quanto um déficit moderado de ' +
+      '250 kcal/dia, com proteína alta e musculação, levaram a perder gordura e ganhar massa magra.',
+  },
+  hall2008: {
+    authors: 'Hall KD',
+    year: 2008,
+    title: 'What is the required energy deficit per unit weight loss?',
+    journal: 'International Journal of Obesity',
+    citation: '32(3):573-576',
+    doi: '10.1038/sj.ijo.0803720',
+    usedFor:
+      'Energia de 1 kg de peso perdido: a regra clássica de ~7.700 kcal/kg (3.500 kcal por libra). ' +
+      'Hall mostra que ela vale bem para quem tem mais gordura e superestima o déficit necessário ' +
+      'para quem tem pouca, por isso o app a usa só como estimativa.',
+  },
 } as const satisfies Record<string, Reference>;
 
 export type ReferenceId = keyof typeof references;

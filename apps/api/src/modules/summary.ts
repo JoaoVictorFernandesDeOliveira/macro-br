@@ -1,6 +1,6 @@
 import { createRoute, type OpenAPIHono, z } from '@hono/zod-openapi';
 import { dateSchema } from '@macro-br/contracts';
-import { foodCompositionUncertaintyV1, type Range } from '@macro-br/core';
+import { foodCompositionUncertaintyV1, kgFromEnergyBalance, type Range } from '@macro-br/core';
 import {
   assessments,
   foods,
@@ -58,7 +58,10 @@ async function targetsByDate(db: Database, userId: string, dates: readonly strin
         const row = rows.find((r) => r.metric === metric && r.validFrom <= date);
         return row ? { min: row.min, avg: row.avg, max: row.max } : null;
       };
-      return [date, { energy: pick('energy_kcal'), protein: pick('protein_g') }] as const;
+      return [
+        date,
+        { energy: pick('energy_kcal'), intake: pick('intake_kcal'), protein: pick('protein_g') },
+      ] as const;
     }),
   );
 }
@@ -81,10 +84,17 @@ async function mealsByDate(db: Database, userId: string, from: string, to: strin
   return rows.map((r) => ({ date: r.date, status: r.status, ...nutrientsFor(r.quantityGrams, r) }));
 }
 
+interface DayTarget {
+  energy: Range | null;
+  intake: Range | null;
+  protein: Range | null;
+}
+const NO_TARGET: DayTarget = { energy: null, intake: null, protein: null };
+
 /** O que foi comido num dia, o saldo (gasto − comido) e a proteína em relação ao mínimo. */
 function daySummary(
   items: readonly { status: string; kcal: number; proteinGrams: number }[],
-  target: { energy: Range | null; protein: Range | null },
+  target: DayTarget,
 ) {
   const eatenItems = items.filter((i) => i.status === 'eaten');
   const eaten = totalsFor(eatenItems);
@@ -94,6 +104,15 @@ function daySummary(
   /* Saldo positivo = déficit (gastou mais do que comeu). Sem gasto calculado, não há saldo. */
   const balance = target.energy ? subtractRanges(target.energy, eaten.kcal) : null;
   const minimum = target.protein?.avg ?? null;
+  /* Saldo que a meta pede: gasto médio − meta de calorias (ex.: 440–880 kcal para perder gordura). */
+  const targetBalance =
+    target.energy && target.intake
+      ? {
+          min: target.energy.avg - target.intake.max,
+          avg: target.energy.avg - target.intake.avg,
+          max: target.energy.avg - target.intake.min,
+        }
+      : null;
 
   return {
     logged,
@@ -101,6 +120,10 @@ function daySummary(
     planned,
     energyExpenditure: target.energy ? roundRange(target.energy, 0) : null,
     balance: balance ? roundRange(balance, 0) : null,
+    calorieTarget: target.intake ? roundRange(target.intake, 0) : null,
+    /* Quanto ainda dá para comer até a meta média (negativo = passou da meta). */
+    remainingKcal: target.intake ? round(target.intake.avg - eaten.kcal.avg, 0) : null,
+    targetBalance: targetBalance ? roundRange(targetBalance, 0) : null,
     protein: {
       minimumGrams: minimum === null ? null : round(minimum, 1),
       remainingGrams:
@@ -112,7 +135,7 @@ function daySummary(
 
 const RULES_USED = (() => {
   const { rule } = foodCompositionUncertaintyV1({ kcal: 0, proteinGrams: 0 });
-  return [rule, { id: 'tdee-factorial', version: 1 }];
+  return [rule, { id: 'tdee-factorial', version: 1 }, { id: 'calorie-target-by-goal', version: 1 }];
 })();
 
 const dayRoute = createRoute({
@@ -197,7 +220,7 @@ export function registerSummaryRoutes(app: OpenAPIHono<AppEnv>) {
       monitoring(db, userId),
     ]);
 
-    const target = targetMap.get(data) ?? { energy: null, protein: null };
+    const target = targetMap.get(data) ?? NO_TARGET;
     return c.json(
       {
         date: data,
@@ -236,7 +259,7 @@ export function registerSummaryRoutes(app: OpenAPIHono<AppEnv>) {
       date,
       ...daySummary(
         items.filter((i) => i.date === date),
-        targetMap.get(date) ?? { energy: null, protein: null },
+        targetMap.get(date) ?? NO_TARGET,
       ),
     }));
 
@@ -248,6 +271,11 @@ export function registerSummaryRoutes(app: OpenAPIHono<AppEnv>) {
       withBalance.length === 0
         ? null
         : withBalance.map((d) => d.balance as Range).reduce(addRanges);
+    const withTarget = logged.filter((d) => d.targetBalance !== null);
+    const targetBalance =
+      withTarget.length === 0
+        ? null
+        : withTarget.map((d) => d.targetBalance as Range).reduce(addRanges);
     const proteinAvg =
       logged.length === 0
         ? null
@@ -264,6 +292,15 @@ export function registerSummaryRoutes(app: OpenAPIHono<AppEnv>) {
         totals: {
           loggedDays: logged.length,
           balance,
+          targetBalance,
+          /* Estimativa pela regra clássica de ~7.700 kcal/kg (positivo = perda). */
+          estimatedLossKg: balance
+            ? {
+                min: round(kgFromEnergyBalance(balance.min), 2),
+                avg: round(kgFromEnergyBalance(balance.avg), 2),
+                max: round(kgFromEnergyBalance(balance.max), 2),
+              }
+            : null,
           proteinAvgGrams: proteinAvg === null ? null : round(proteinAvg, 1),
           proteinAvgGramsPerKg:
             proteinAvg === null || !last ? null : round(proteinAvg / last.weightKg, 2),
