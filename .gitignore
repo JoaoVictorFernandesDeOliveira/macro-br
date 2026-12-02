@@ -11,6 +11,7 @@ coverage/
 # Expo
 .expo/
 web-build/
+expo-env.d.ts
 
 # Variáveis de ambiente (nunca subir segredos)
 .env
@@ -29,3 +30,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+
+# Banco local da API (PGlite)
+apps/api/.data/

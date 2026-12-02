@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "MacroBR",
+    "slug": "macro-br",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "macrobr",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F6F7F4",
+    "android": {
+      "package": "dev.macrobr.app"
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"]
+  }
+}

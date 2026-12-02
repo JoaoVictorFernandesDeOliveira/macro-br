@@ -218,6 +218,38 @@ describe('documentação', () => {
       '/v1/registros/{tipo}/{id}',
       '/v1/resumo/dia',
       '/v1/resumo/semana',
+      '/v1/saude',
     ]);
+  });
+});
+
+describe('saúde e CORS', () => {
+  it('GET /v1/saude responde sem login', async () => {
+    const res = await get('/v1/saude');
+
+    expect(res.status).toBe(200);
+    expect(await res.json()).toEqual({ status: 'ok' });
+  });
+
+  it('libera o app configurado a chamar a API com cookie, e mais ninguém', async () => {
+    const auth = createAuth({
+      db,
+      secret: 'segredo-de-teste-com-pelo-menos-32-caracteres',
+      baseURL: BASE,
+      trustedOrigins: [BASE, 'http://localhost:8081'],
+    });
+    const comCors = createApp({ db, auth, allowedOrigins: ['http://localhost:8081'] });
+    const preflight = (origin: string) =>
+      comCors.request(`${BASE}/v1/eu`, {
+        method: 'OPTIONS',
+        headers: { origin, 'access-control-request-method': 'GET' },
+      });
+
+    const liberado = await preflight('http://localhost:8081');
+    expect(liberado.headers.get('access-control-allow-origin')).toBe('http://localhost:8081');
+    expect(liberado.headers.get('access-control-allow-credentials')).toBe('true');
+
+    const outro = await preflight('https://site-qualquer.com');
+    expect(outro.headers.get('access-control-allow-origin')).toBeNull();
   });
 });
