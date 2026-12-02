@@ -15,6 +15,13 @@
       "when": 1796168718475,
       "tag": "0001_auth_better_auth",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796231147101,
+      "tag": "0002_foods_busca_categoria",
+      "breakpoints": true
     }
   ]
 }

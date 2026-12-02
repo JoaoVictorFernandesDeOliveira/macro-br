@@ -1,6 +1,15 @@
 export * as schema from './schema/index.js';
 export * from './schema/index.js';
 export { deleteUserAccount } from './account.js';
+export {
+  normalizeForSearch,
+  searchFoods,
+  seedTacoFoods,
+  TACO_CITATION,
+  tacoFoodId,
+  tacoFoodRows,
+  type FoodSearchOptions,
+} from './foods.js';
 
 import type { PgDatabase, PgQueryResultHKT } from 'drizzle-orm/pg-core';
 import type * as schemaTypes from './schema/index.js';

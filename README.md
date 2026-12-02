@@ -182,6 +182,8 @@ Regras iniciais (a lista completa será montada em `docs/regras.md`, cobrindo to
 
 Casos que ainda serão pesquisados e documentados: pessoas com obesidade (proteína por massa magra ou peso ajustado), mulheres, idosos, iniciantes × treinados, ganho de massa (superávit), limites mínimos de calorias e ritmos máximos seguros.
 
+Os valores dos alimentos também têm fonte: a origem de cada base, a licença e o que foi importado ficam em [`docs/fontes-de-dados.md`](docs/fontes-de-dados.md).
+
 ### Regras versionadas
 
 As regras vão mudar com o tempo (novos estudos, ajustes de coeficientes, novos perfis). Para isso não bagunçar o histórico:

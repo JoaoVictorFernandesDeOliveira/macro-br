@@ -1,0 +1,4163 @@
+{
+  "fonte": "Tabela Brasileira de Composição de Alimentos (TACO), 4ª edição revisada e ampliada. NEPA/UNICAMP, 2011.",
+  "unidade": "por 100 g de parte comestível",
+  "foraDaBase": [
+    "450 Iogurte, sabor abacaxi",
+    "457 Leite, de vaca, desnatado, UHT",
+    "458 Leite, de vaca, integral",
+    "591 Coco, verde, cru"
+  ],
+  "alimentos": [
+    {
+      "numero": 1,
+      "nome": "Arroz, integral, cozido",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 124,
+      "proteinaPor100g": 2.6
+    },
+    {
+      "numero": 2,
+      "nome": "Arroz, integral, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 360,
+      "proteinaPor100g": 7.3
+    },
+    {
+      "numero": 3,
+      "nome": "Arroz, tipo 1, cozido",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 128,
+      "proteinaPor100g": 2.5
+    },
+    {
+      "numero": 4,
+      "nome": "Arroz, tipo 1, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 358,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 5,
+      "nome": "Arroz, tipo 2, cozido",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 130,
+      "proteinaPor100g": 2.6
+    },
+    {
+      "numero": 6,
+      "nome": "Arroz, tipo 2, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 358,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 7,
+      "nome": "Aveia, flocos, crua",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 394,
+      "proteinaPor100g": 13.9
+    },
+    {
+      "numero": 8,
+      "nome": "Biscoito, doce, maisena",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 443,
+      "proteinaPor100g": 8.1
+    },
+    {
+      "numero": 9,
+      "nome": "Biscoito, doce, recheado com chocolate",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 472,
+      "proteinaPor100g": 6.4
+    },
+    {
+      "numero": 10,
+      "nome": "Biscoito, doce, recheado com morango",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 471,
+      "proteinaPor100g": 5.7
+    },
+    {
+      "numero": 11,
+      "nome": "Biscoito, doce, wafer, recheado de chocolate",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 502,
+      "proteinaPor100g": 5.6
+    },
+    {
+      "numero": 12,
+      "nome": "Biscoito, doce, wafer, recheado de morango",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 513,
+      "proteinaPor100g": 4.5
+    },
+    {
+      "numero": 13,
+      "nome": "Biscoito, salgado, cream cracker",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 432,
+      "proteinaPor100g": 10.1
+    },
+    {
+      "numero": 14,
+      "nome": "Bolo, mistura para",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 419,
+      "proteinaPor100g": 6.2
+    },
+    {
+      "numero": 15,
+      "nome": "Bolo, pronto, aipim",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 324,
+      "proteinaPor100g": 4.4
+    },
+    {
+      "numero": 16,
+      "nome": "Bolo, pronto, chocolate",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 410,
+      "proteinaPor100g": 6.2
+    },
+    {
+      "numero": 17,
+      "nome": "Bolo, pronto, coco",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 333,
+      "proteinaPor100g": 5.7
+    },
+    {
+      "numero": 18,
+      "nome": "Bolo, pronto, milho",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 311,
+      "proteinaPor100g": 4.8
+    },
+    {
+      "numero": 19,
+      "nome": "Canjica, branca, crua",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 358,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 20,
+      "nome": "Canjica, com leite integral",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 112,
+      "proteinaPor100g": 2.4
+    },
+    {
+      "numero": 21,
+      "nome": "Cereais, milho, flocos, com sal",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 370,
+      "proteinaPor100g": 7.3
+    },
+    {
+      "numero": 22,
+      "nome": "Cereais, milho, flocos, sem sal",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 363,
+      "proteinaPor100g": 6.9
+    },
+    {
+      "numero": 23,
+      "nome": "Cereais, mingau, milho, infantil",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 394,
+      "proteinaPor100g": 6.4
+    },
+    {
+      "numero": 24,
+      "nome": "Cereais, mistura para vitamina, trigo, cevada e aveia",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 381,
+      "proteinaPor100g": 8.9
+    },
+    {
+      "numero": 25,
+      "nome": "Cereal matinal, milho",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 365,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 26,
+      "nome": "Cereal matinal, milho, açúcar",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 377,
+      "proteinaPor100g": 4.7
+    },
+    {
+      "numero": 27,
+      "nome": "Creme de arroz, pó",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 386,
+      "proteinaPor100g": 7.0
+    },
+    {
+      "numero": 28,
+      "nome": "Creme de milho, pó",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 333,
+      "proteinaPor100g": 4.8
+    },
+    {
+      "numero": 29,
+      "nome": "Curau, milho verde",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 78,
+      "proteinaPor100g": 2.4
+    },
+    {
+      "numero": 30,
+      "nome": "Curau, milho verde, mistura para",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 402,
+      "proteinaPor100g": 2.2
+    },
+    {
+      "numero": 31,
+      "nome": "Farinha, de arroz, enriquecida",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 363,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 32,
+      "nome": "Farinha, de centeio, integral",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 336,
+      "proteinaPor100g": 12.5
+    },
+    {
+      "numero": 33,
+      "nome": "Farinha, de milho, amarela",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 351,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 34,
+      "nome": "Farinha, de rosca",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 371,
+      "proteinaPor100g": 11.4
+    },
+    {
+      "numero": 35,
+      "nome": "Farinha, de trigo",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 360,
+      "proteinaPor100g": 9.8
+    },
+    {
+      "numero": 36,
+      "nome": "Farinha, láctea, de cereais",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 415,
+      "proteinaPor100g": 11.9
+    },
+    {
+      "numero": 37,
+      "nome": "Lasanha, massa fresca, cozida",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 164,
+      "proteinaPor100g": 5.8
+    },
+    {
+      "numero": 38,
+      "nome": "Lasanha, massa fresca, crua",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 220,
+      "proteinaPor100g": 7.0
+    },
+    {
+      "numero": 39,
+      "nome": "Macarrão, instantâneo",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 436,
+      "proteinaPor100g": 8.8
+    },
+    {
+      "numero": 40,
+      "nome": "Macarrão, trigo, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 371,
+      "proteinaPor100g": 10.0
+    },
+    {
+      "numero": 41,
+      "nome": "Macarrão, trigo, cru, com ovos",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 371,
+      "proteinaPor100g": 10.3
+    },
+    {
+      "numero": 42,
+      "nome": "Milho, amido, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 361,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 43,
+      "nome": "Milho, fubá, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 353,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 44,
+      "nome": "Milho, verde, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 138,
+      "proteinaPor100g": 6.6
+    },
+    {
+      "numero": 45,
+      "nome": "Milho, verde, enlatado, drenado",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 98,
+      "proteinaPor100g": 3.2
+    },
+    {
+      "numero": 46,
+      "nome": "Mingau tradicional, pó",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 373,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 47,
+      "nome": "Pamonha, barra para cozimento, pré-cozida",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 171,
+      "proteinaPor100g": 2.6
+    },
+    {
+      "numero": 48,
+      "nome": "Pão, aveia, forma",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 343,
+      "proteinaPor100g": 12.4
+    },
+    {
+      "numero": 49,
+      "nome": "Pão, de soja",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 309,
+      "proteinaPor100g": 11.3
+    },
+    {
+      "numero": 50,
+      "nome": "Pão, glúten, forma",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 253,
+      "proteinaPor100g": 12.0
+    },
+    {
+      "numero": 51,
+      "nome": "Pão, milho, forma",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 292,
+      "proteinaPor100g": 8.3
+    },
+    {
+      "numero": 52,
+      "nome": "Pão, trigo, forma, integral",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 253,
+      "proteinaPor100g": 9.4
+    },
+    {
+      "numero": 53,
+      "nome": "Pão, trigo, francês",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 300,
+      "proteinaPor100g": 8.0
+    },
+    {
+      "numero": 54,
+      "nome": "Pão, trigo, sovado",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 311,
+      "proteinaPor100g": 8.4
+    },
+    {
+      "numero": 55,
+      "nome": "Pastel, de carne, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 289,
+      "proteinaPor100g": 10.7
+    },
+    {
+      "numero": 56,
+      "nome": "Pastel, de carne, frito",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 388,
+      "proteinaPor100g": 10.1
+    },
+    {
+      "numero": 57,
+      "nome": "Pastel, de queijo, cru",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 308,
+      "proteinaPor100g": 9.9
+    },
+    {
+      "numero": 58,
+      "nome": "Pastel, de queijo, frito",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 422,
+      "proteinaPor100g": 8.7
+    },
+    {
+      "numero": 59,
+      "nome": "Pastel, massa, crua",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 310,
+      "proteinaPor100g": 6.9
+    },
+    {
+      "numero": 60,
+      "nome": "Pastel, massa, frita",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 570,
+      "proteinaPor100g": 6.0
+    },
+    {
+      "numero": 61,
+      "nome": "Pipoca, com óleo de soja, sem sal",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 448,
+      "proteinaPor100g": 9.9
+    },
+    {
+      "numero": 62,
+      "nome": "Polenta, pré-cozida",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 103,
+      "proteinaPor100g": 2.3
+    },
+    {
+      "numero": 63,
+      "nome": "Torrada, pão francês",
+      "categoria": "Cereais e derivados",
+      "kcalPor100g": 377,
+      "proteinaPor100g": 10.5
+    },
+    {
+      "numero": 64,
+      "nome": "Abóbora, cabotian, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 48,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 65,
+      "nome": "Abóbora, cabotian, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 1.7
+    },
+    {
+      "numero": 66,
+      "nome": "Abóbora, menina brasileira, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 67,
+      "nome": "Abóbora, moranga, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 12,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 68,
+      "nome": "Abóbora, moranga, refogada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 29,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 69,
+      "nome": "Abóbora, pescoço, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 24,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 70,
+      "nome": "Abobrinha, italiana, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 15,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 71,
+      "nome": "Abobrinha, italiana, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 72,
+      "nome": "Abobrinha, italiana, refogada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 24,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 73,
+      "nome": "Abobrinha, paulista, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 31,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 74,
+      "nome": "Acelga, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 21,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 75,
+      "nome": "Agrião, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 17,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 76,
+      "nome": "Aipo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 77,
+      "nome": "Alface, americana, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 9,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 78,
+      "nome": "Alface, crespa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 11,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 79,
+      "nome": "Alface, lisa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 1.7
+    },
+    {
+      "numero": 80,
+      "nome": "Alface, roxa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 13,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 81,
+      "nome": "Alfavaca, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 29,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 82,
+      "nome": "Alho, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 113,
+      "proteinaPor100g": 7.0
+    },
+    {
+      "numero": 83,
+      "nome": "Alho-poró, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 32,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 84,
+      "nome": "Almeirão, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 18,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 85,
+      "nome": "Almeirão, refogado",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 65,
+      "proteinaPor100g": 1.7
+    },
+    {
+      "numero": 86,
+      "nome": "Batata, baroa, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 80,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 87,
+      "nome": "Batata, baroa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 101,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 88,
+      "nome": "Batata, doce, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 77,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 89,
+      "nome": "Batata, doce, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 118,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 90,
+      "nome": "Batata, frita, tipo chips, industrializada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 543,
+      "proteinaPor100g": 5.6
+    },
+    {
+      "numero": 91,
+      "nome": "Batata, inglesa, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 52,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 92,
+      "nome": "Batata, inglesa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 64,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 93,
+      "nome": "Batata, inglesa, frita",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 267,
+      "proteinaPor100g": 5.0
+    },
+    {
+      "numero": 94,
+      "nome": "Batata, inglesa, sauté",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 68,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 95,
+      "nome": "Berinjela, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 96,
+      "nome": "Berinjela, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 20,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 97,
+      "nome": "Beterraba, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 32,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 98,
+      "nome": "Beterraba, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 49,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 99,
+      "nome": "Biscoito, polvilho doce",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 438,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 100,
+      "nome": "Brócolis, cozido",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 25,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 101,
+      "nome": "Brócolis, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 25,
+      "proteinaPor100g": 3.6
+    },
+    {
+      "numero": 102,
+      "nome": "Cará, cozido",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 78,
+      "proteinaPor100g": 1.5
+    },
+    {
+      "numero": 103,
+      "nome": "Cará, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 96,
+      "proteinaPor100g": 2.3
+    },
+    {
+      "numero": 104,
+      "nome": "Caruru, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 34,
+      "proteinaPor100g": 3.2
+    },
+    {
+      "numero": 105,
+      "nome": "Catalonha, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 24,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 106,
+      "nome": "Catalonha, refogada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 63,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 107,
+      "nome": "Cebola, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 1.7
+    },
+    {
+      "numero": 108,
+      "nome": "Cebolinha, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 20,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 109,
+      "nome": "Cenoura, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 30,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 110,
+      "nome": "Cenoura, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 34,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 111,
+      "nome": "Chicória, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 112,
+      "nome": "Chuchu, cozido",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 113,
+      "nome": "Chuchu, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 17,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 114,
+      "nome": "Coentro, folhas desidratadas",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 309,
+      "proteinaPor100g": 20.9
+    },
+    {
+      "numero": 115,
+      "nome": "Couve, manteiga, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 27,
+      "proteinaPor100g": 2.9
+    },
+    {
+      "numero": 116,
+      "nome": "Couve, manteiga, refogada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 90,
+      "proteinaPor100g": 1.7
+    },
+    {
+      "numero": 117,
+      "nome": "Couve-flor, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 23,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 118,
+      "nome": "Couve-flor, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 119,
+      "nome": "Espinafre, Nova Zelândia, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 16,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 120,
+      "nome": "Espinafre, Nova Zelândia, refogado",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 67,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 121,
+      "nome": "Farinha, de mandioca, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 361,
+      "proteinaPor100g": 1.6
+    },
+    {
+      "numero": 122,
+      "nome": "Farinha, de mandioca, torrada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 365,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 123,
+      "nome": "Farinha, de puba",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 360,
+      "proteinaPor100g": 1.6
+    },
+    {
+      "numero": 124,
+      "nome": "Fécula, de mandioca",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 331,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 125,
+      "nome": "Feijão, broto, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 4.2
+    },
+    {
+      "numero": 126,
+      "nome": "Inhame, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 97,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 127,
+      "nome": "Jiló, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 27,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 128,
+      "nome": "Jurubeba, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 126,
+      "proteinaPor100g": 4.4
+    },
+    {
+      "numero": 129,
+      "nome": "Mandioca, cozida",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 125,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 130,
+      "nome": "Mandioca, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 151,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 131,
+      "nome": "Mandioca, farofa, temperada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 406,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 132,
+      "nome": "Mandioca, frita",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 300,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 133,
+      "nome": "Manjericão, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 21,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 134,
+      "nome": "Maxixe, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 135,
+      "nome": "Mostarda, folha, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 18,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 136,
+      "nome": "Nhoque, batata, cozido",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 181,
+      "proteinaPor100g": 5.9
+    },
+    {
+      "numero": 137,
+      "nome": "Nabo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 18,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 138,
+      "nome": "Palmito, juçara, em conserva",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 23,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 139,
+      "nome": "Palmito, pupunha, em conserva",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 29,
+      "proteinaPor100g": 2.5
+    },
+    {
+      "numero": 140,
+      "nome": "Pão, de queijo, assado",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 363,
+      "proteinaPor100g": 5.1
+    },
+    {
+      "numero": 141,
+      "nome": "Pão, de queijo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 295,
+      "proteinaPor100g": 3.6
+    },
+    {
+      "numero": 142,
+      "nome": "Pepino, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 10,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 143,
+      "nome": "Pimentão, amarelo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 28,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 144,
+      "nome": "Pimentão, verde, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 21,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 145,
+      "nome": "Pimentão, vermelho, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 23,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 146,
+      "nome": "Polvilho, doce",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 351,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 147,
+      "nome": "Quiabo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 30,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 148,
+      "nome": "Rabanete, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 149,
+      "nome": "Repolho, branco, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 17,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 150,
+      "nome": "Repolho, roxo, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 31,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 151,
+      "nome": "Repolho, roxo, refogado",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 42,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 152,
+      "nome": "Rúcula, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 13,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 153,
+      "nome": "Salsa, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 33,
+      "proteinaPor100g": 3.3
+    },
+    {
+      "numero": 154,
+      "nome": "Seleta de legumes, enlatada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 57,
+      "proteinaPor100g": 3.4
+    },
+    {
+      "numero": 155,
+      "nome": "Serralha, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 30,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 156,
+      "nome": "Taioba, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 34,
+      "proteinaPor100g": 2.9
+    },
+    {
+      "numero": 157,
+      "nome": "Tomate, com semente, cru",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 15,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 158,
+      "nome": "Tomate, extrato",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 61,
+      "proteinaPor100g": 2.4
+    },
+    {
+      "numero": 159,
+      "nome": "Tomate, molho industrializado",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 38,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 160,
+      "nome": "Tomate, purê",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 28,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 161,
+      "nome": "Tomate, salada",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 21,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 162,
+      "nome": "Vagem, crua",
+      "categoria": "Verduras, hortaliças e derivados",
+      "kcalPor100g": 25,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 163,
+      "nome": "Abacate, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 96,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 164,
+      "nome": "Abacaxi, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 48,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 165,
+      "nome": "Abacaxi, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 31,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 166,
+      "nome": "Abiu, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 62,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 167,
+      "nome": "Açaí, polpa, com xarope de guaraná e glucose",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 110,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 168,
+      "nome": "Açaí, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 58,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 169,
+      "nome": "Acerola, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 33,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 170,
+      "nome": "Acerola, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 22,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 171,
+      "nome": "Ameixa, calda, enlatada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 183,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 172,
+      "nome": "Ameixa, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 53,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 173,
+      "nome": "Ameixa, em calda, enlatada, drenada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 177,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 174,
+      "nome": "Atemóia, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 97,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 175,
+      "nome": "Banana, da terra, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 128,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 176,
+      "nome": "Banana, doce em barra",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 280,
+      "proteinaPor100g": 2.2
+    },
+    {
+      "numero": 177,
+      "nome": "Banana, figo, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 105,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 178,
+      "nome": "Banana, maçã, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 87,
+      "proteinaPor100g": 1.8
+    },
+    {
+      "numero": 179,
+      "nome": "Banana, nanica, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 92,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 180,
+      "nome": "Banana, ouro, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 112,
+      "proteinaPor100g": 1.5
+    },
+    {
+      "numero": 181,
+      "nome": "Banana, pacova, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 78,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 182,
+      "nome": "Banana, prata, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 98,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 183,
+      "nome": "Cacau, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 74,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 184,
+      "nome": "Cajá-Manga, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 46,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 185,
+      "nome": "Cajá, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 26,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 186,
+      "nome": "Caju, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 43,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 187,
+      "nome": "Caju, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 37,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 188,
+      "nome": "Caju, suco concentrado, envasado",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 45,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 189,
+      "nome": "Caqui, chocolate, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 71,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 190,
+      "nome": "Carambola, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 46,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 191,
+      "nome": "Ciriguela, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 76,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 192,
+      "nome": "Cupuaçu, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 49,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 193,
+      "nome": "Cupuaçu, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 49,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 194,
+      "nome": "Figo, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 195,
+      "nome": "Figo, enlatado, em calda",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 184,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 196,
+      "nome": "Fruta-pão, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 67,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 197,
+      "nome": "Goiaba, branca, com casca, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 52,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 198,
+      "nome": "Goiaba, doce em pasta",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 269,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 199,
+      "nome": "Goiaba, doce, cascão",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 286,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 200,
+      "nome": "Goiaba, vermelha, com casca, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 54,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 201,
+      "nome": "Graviola, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 62,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 202,
+      "nome": "Graviola, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 38,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 203,
+      "nome": "Jabuticaba, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 58,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 204,
+      "nome": "Jaca, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 88,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 205,
+      "nome": "Jambo, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 27,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 206,
+      "nome": "Jamelão, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 207,
+      "nome": "Kiwi, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 51,
+      "proteinaPor100g": 1.3
+    },
+    {
+      "numero": 208,
+      "nome": "Laranja, baía, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 45,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 209,
+      "nome": "Laranja, baía, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 37,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 210,
+      "nome": "Laranja, da terra, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 51,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 211,
+      "nome": "Laranja, da terra, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 212,
+      "nome": "Laranja, lima, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 46,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 213,
+      "nome": "Laranja, lima, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 214,
+      "nome": "Laranja, pêra, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 37,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 215,
+      "nome": "Laranja, pêra, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 33,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 216,
+      "nome": "Laranja, valência, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 46,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 217,
+      "nome": "Laranja, valência, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 36,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 218,
+      "nome": "Limão, cravo, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 14,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 219,
+      "nome": "Limão, galego, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 22,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 220,
+      "nome": "Limão, tahiti, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 32,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 221,
+      "nome": "Maçã, Argentina, com casca, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 63,
+      "proteinaPor100g": 0.2
+    },
+    {
+      "numero": 222,
+      "nome": "Maçã, Fuji, com casca, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 56,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 223,
+      "nome": "Macaúba, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 404,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 224,
+      "nome": "Mamão, doce em calda, drenado",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 196,
+      "proteinaPor100g": 0.2
+    },
+    {
+      "numero": 225,
+      "nome": "Mamão, Formosa, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 45,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 226,
+      "nome": "Mamão, Papaia, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 40,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 227,
+      "nome": "Mamão verde, doce em calda, drenado",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 209,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 228,
+      "nome": "Manga, Haden, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 64,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 229,
+      "nome": "Manga, Palmer, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 72,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 230,
+      "nome": "Manga, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 48,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 231,
+      "nome": "Manga, Tommy Atkins, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 51,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 232,
+      "nome": "Maracujá, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 68,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 233,
+      "nome": "Maracujá, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 234,
+      "nome": "Maracujá, suco concentrado, envasado",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 42,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 235,
+      "nome": "Melancia, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 33,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 236,
+      "nome": "Melão, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 29,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 237,
+      "nome": "Mexerica, Murcote, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 58,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 238,
+      "nome": "Mexerica, Rio, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 37,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 239,
+      "nome": "Morango, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 30,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 240,
+      "nome": "Nêspera, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 43,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 241,
+      "nome": "Pequi, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 205,
+      "proteinaPor100g": 2.3
+    },
+    {
+      "numero": 242,
+      "nome": "Pêra, Park, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 61,
+      "proteinaPor100g": 0.2
+    },
+    {
+      "numero": 243,
+      "nome": "Pêra, Williams, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 53,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 244,
+      "nome": "Pêssego, Aurora, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 36,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 245,
+      "nome": "Pêssego, enlatado, em calda",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 63,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 246,
+      "nome": "Pinha, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 88,
+      "proteinaPor100g": 1.5
+    },
+    {
+      "numero": 247,
+      "nome": "Pitanga, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 248,
+      "nome": "Pitanga, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 19,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 249,
+      "nome": "Romã, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 56,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 250,
+      "nome": "Tamarindo, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 276,
+      "proteinaPor100g": 3.2
+    },
+    {
+      "numero": 251,
+      "nome": "Tangerina, Poncã, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 38,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 252,
+      "nome": "Tangerina, Poncã, suco",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 36,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 253,
+      "nome": "Tucumã, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 262,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 254,
+      "nome": "Umbu, cru",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 37,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 255,
+      "nome": "Umbu, polpa, congelada",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 34,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 256,
+      "nome": "Uva, Itália, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 53,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 257,
+      "nome": "Uva, Rubi, crua",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 49,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 258,
+      "nome": "Uva, suco concentrado, envasado",
+      "categoria": "Frutas e derivados",
+      "kcalPor100g": 58,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 259,
+      "nome": "Azeite, de dendê",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 260,
+      "nome": "Azeite, de oliva, extra virgem",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 261,
+      "nome": "Manteiga, com sal",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 726,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 262,
+      "nome": "Manteiga, sem sal",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 758,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 263,
+      "nome": "Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 596,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 264,
+      "nome": "Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 723,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 265,
+      "nome": "Margarina, com óleo interesterificado, com sal (65%de lipídeos)",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 594,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 266,
+      "nome": "Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 593,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 267,
+      "nome": "Óleo, de babaçu",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 268,
+      "nome": "Óleo, de canola",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 269,
+      "nome": "Óleo, de girassol",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 270,
+      "nome": "Óleo, de milho",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 271,
+      "nome": "Óleo, de pequi",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 272,
+      "nome": "Óleo, de soja",
+      "categoria": "Gorduras e óleos",
+      "kcalPor100g": 884,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 273,
+      "nome": "Abadejo, filé, congelado, assado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 112,
+      "proteinaPor100g": 23.5
+    },
+    {
+      "numero": 274,
+      "nome": "Abadejo, filé, congelado,cozido",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 91,
+      "proteinaPor100g": 19.3
+    },
+    {
+      "numero": 275,
+      "nome": "Abadejo, filé, congelado, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 59,
+      "proteinaPor100g": 13.1
+    },
+    {
+      "numero": 276,
+      "nome": "Abadejo, filé, congelado, grelhado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 130,
+      "proteinaPor100g": 27.6
+    },
+    {
+      "numero": 277,
+      "nome": "Atum, conserva em óleo",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 166,
+      "proteinaPor100g": 26.2
+    },
+    {
+      "numero": 278,
+      "nome": "Atum, fresco, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 118,
+      "proteinaPor100g": 25.7
+    },
+    {
+      "numero": 279,
+      "nome": "Bacalhau, salgado, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 136,
+      "proteinaPor100g": 29.0
+    },
+    {
+      "numero": 280,
+      "nome": "Bacalhau, salgado, refogado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 140,
+      "proteinaPor100g": 24.0
+    },
+    {
+      "numero": 281,
+      "nome": "Cação, posta, com farinha de trigo, frita",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 208,
+      "proteinaPor100g": 25.0
+    },
+    {
+      "numero": 282,
+      "nome": "Cação, posta, cozida",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 116,
+      "proteinaPor100g": 25.6
+    },
+    {
+      "numero": 283,
+      "nome": "Cação, posta, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 83,
+      "proteinaPor100g": 17.9
+    },
+    {
+      "numero": 284,
+      "nome": "Camarão, Rio Grande, grande, cozido",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 90,
+      "proteinaPor100g": 19.0
+    },
+    {
+      "numero": 285,
+      "nome": "Camarão, Rio Grande, grande, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 47,
+      "proteinaPor100g": 10.0
+    },
+    {
+      "numero": 286,
+      "nome": "Camarão, Sete Barbas, sem cabeça, com casca, frito",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 231,
+      "proteinaPor100g": 18.4
+    },
+    {
+      "numero": 287,
+      "nome": "Caranguejo, cozido",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 83,
+      "proteinaPor100g": 18.5
+    },
+    {
+      "numero": 288,
+      "nome": "Corimba, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 128,
+      "proteinaPor100g": 17.4
+    },
+    {
+      "numero": 289,
+      "nome": "Corimbatá, assado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 261,
+      "proteinaPor100g": 19.9
+    },
+    {
+      "numero": 290,
+      "nome": "Corimbatá, cozido",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 239,
+      "proteinaPor100g": 20.1
+    },
+    {
+      "numero": 291,
+      "nome": "Corvina de água doce, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 101,
+      "proteinaPor100g": 18.9
+    },
+    {
+      "numero": 292,
+      "nome": "Corvina do mar, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 94,
+      "proteinaPor100g": 18.6
+    },
+    {
+      "numero": 293,
+      "nome": "Corvina grande, assada",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 147,
+      "proteinaPor100g": 26.8
+    },
+    {
+      "numero": 294,
+      "nome": "Corvina grande, cozida",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 100,
+      "proteinaPor100g": 23.4
+    },
+    {
+      "numero": 295,
+      "nome": "Dourada de água doce, fresca",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 131,
+      "proteinaPor100g": 18.8
+    },
+    {
+      "numero": 296,
+      "nome": "Lambari, congelado, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 131,
+      "proteinaPor100g": 16.8
+    },
+    {
+      "numero": 297,
+      "nome": "Lambari, congelado, frito",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 327,
+      "proteinaPor100g": 28.4
+    },
+    {
+      "numero": 298,
+      "nome": "Lambari, fresco, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 152,
+      "proteinaPor100g": 15.7
+    },
+    {
+      "numero": 299,
+      "nome": "Manjuba, com farinha de trigo, frita",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 344,
+      "proteinaPor100g": 23.5
+    },
+    {
+      "numero": 300,
+      "nome": "Manjuba, frita",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 349,
+      "proteinaPor100g": 30.1
+    },
+    {
+      "numero": 301,
+      "nome": "Merluza, filé, assado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 122,
+      "proteinaPor100g": 26.6
+    },
+    {
+      "numero": 302,
+      "nome": "Merluza, filé, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 89,
+      "proteinaPor100g": 16.6
+    },
+    {
+      "numero": 303,
+      "nome": "Merluza, filé, frito",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 192,
+      "proteinaPor100g": 26.9
+    },
+    {
+      "numero": 304,
+      "nome": "Pescada, branca, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 111,
+      "proteinaPor100g": 16.3
+    },
+    {
+      "numero": 305,
+      "nome": "Pescada, branca, frita",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 223,
+      "proteinaPor100g": 27.4
+    },
+    {
+      "numero": 306,
+      "nome": "Pescada, filé, com farinha de trigo, frito",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 283,
+      "proteinaPor100g": 21.4
+    },
+    {
+      "numero": 307,
+      "nome": "Pescada, filé, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 107,
+      "proteinaPor100g": 16.7
+    },
+    {
+      "numero": 308,
+      "nome": "Pescada, filé, frito",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 154,
+      "proteinaPor100g": 28.6
+    },
+    {
+      "numero": 309,
+      "nome": "Pescada, filé, molho escabeche",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 142,
+      "proteinaPor100g": 11.8
+    },
+    {
+      "numero": 310,
+      "nome": "Pescadinha, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 76,
+      "proteinaPor100g": 15.5
+    },
+    {
+      "numero": 311,
+      "nome": "Pintado, assado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 192,
+      "proteinaPor100g": 36.5
+    },
+    {
+      "numero": 312,
+      "nome": "Pintado, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 91,
+      "proteinaPor100g": 18.6
+    },
+    {
+      "numero": 313,
+      "nome": "Pintado, grelhado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 152,
+      "proteinaPor100g": 30.8
+    },
+    {
+      "numero": 314,
+      "nome": "Porquinho, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 93,
+      "proteinaPor100g": 20.5
+    },
+    {
+      "numero": 315,
+      "nome": "Salmão, filé, com pele, fresco, grelhado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 229,
+      "proteinaPor100g": 23.9
+    },
+    {
+      "numero": 316,
+      "nome": "Salmão, sem pele, fresco, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 170,
+      "proteinaPor100g": 19.3
+    },
+    {
+      "numero": 317,
+      "nome": "Salmão, sem pele, fresco, grelhado",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 243,
+      "proteinaPor100g": 26.1
+    },
+    {
+      "numero": 318,
+      "nome": "Sardinha, assada",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 164,
+      "proteinaPor100g": 32.2
+    },
+    {
+      "numero": 319,
+      "nome": "Sardinha, conserva em óleo",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 285,
+      "proteinaPor100g": 15.9
+    },
+    {
+      "numero": 320,
+      "nome": "Sardinha, frita",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 257,
+      "proteinaPor100g": 33.4
+    },
+    {
+      "numero": 321,
+      "nome": "Sardinha, inteira, crua",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 114,
+      "proteinaPor100g": 21.1
+    },
+    {
+      "numero": 322,
+      "nome": "Tucunaré, filé, congelado, cru",
+      "categoria": "Pescados e frutos do mar",
+      "kcalPor100g": 88,
+      "proteinaPor100g": 18.0
+    },
+    {
+      "numero": 323,
+      "nome": "Apresuntado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 129,
+      "proteinaPor100g": 13.5
+    },
+    {
+      "numero": 324,
+      "nome": "Caldo de carne, tablete",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 241,
+      "proteinaPor100g": 7.8
+    },
+    {
+      "numero": 325,
+      "nome": "Caldo de galinha, tablete",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 251,
+      "proteinaPor100g": 6.3
+    },
+    {
+      "numero": 326,
+      "nome": "Carne, bovina, acém, moído, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 212,
+      "proteinaPor100g": 26.7
+    },
+    {
+      "numero": 327,
+      "nome": "Carne, bovina, acém, moído, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 137,
+      "proteinaPor100g": 19.4
+    },
+    {
+      "numero": 328,
+      "nome": "Carne, bovina, acém, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 215,
+      "proteinaPor100g": 27.3
+    },
+    {
+      "numero": 329,
+      "nome": "Carne, bovina, acém, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 144,
+      "proteinaPor100g": 20.8
+    },
+    {
+      "numero": 330,
+      "nome": "Carne, bovina, almôndegas, cruas",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 189,
+      "proteinaPor100g": 12.3
+    },
+    {
+      "numero": 331,
+      "nome": "Carne, bovina, almôndegas, fritas",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 272,
+      "proteinaPor100g": 18.2
+    },
+    {
+      "numero": 332,
+      "nome": "Carne, bovina, bucho, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 133,
+      "proteinaPor100g": 21.6
+    },
+    {
+      "numero": 333,
+      "nome": "Carne, bovina, bucho, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 137,
+      "proteinaPor100g": 20.5
+    },
+    {
+      "numero": 334,
+      "nome": "Carne, bovina, capa de contra-filé, com gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 217,
+      "proteinaPor100g": 19.2
+    },
+    {
+      "numero": 335,
+      "nome": "Carne, bovina, capa de contra-filé, com gordura, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 312,
+      "proteinaPor100g": 30.7
+    },
+    {
+      "numero": 336,
+      "nome": "Carne, bovina, capa de contra-filé, sem gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 131,
+      "proteinaPor100g": 21.5
+    },
+    {
+      "numero": 337,
+      "nome": "Carne, bovina, capa de contra-filé, sem gordura, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 239,
+      "proteinaPor100g": 35.1
+    },
+    {
+      "numero": 338,
+      "nome": "Carne, bovina, charque, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 263,
+      "proteinaPor100g": 36.4
+    },
+    {
+      "numero": 339,
+      "nome": "Carne, bovina, charque, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 249,
+      "proteinaPor100g": 22.7
+    },
+    {
+      "numero": 340,
+      "nome": "Carne, bovina, contra-filé, à milanesa",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 352,
+      "proteinaPor100g": 20.6
+    },
+    {
+      "numero": 341,
+      "nome": "Carne, bovina, contra-filé de costela, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 202,
+      "proteinaPor100g": 19.8
+    },
+    {
+      "numero": 342,
+      "nome": "Carne, bovina, contra-filé de costela, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 275,
+      "proteinaPor100g": 29.9
+    },
+    {
+      "numero": 343,
+      "nome": "Carne, bovina, contra-filé, com gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 206,
+      "proteinaPor100g": 21.2
+    },
+    {
+      "numero": 344,
+      "nome": "Carne, bovina, contra-filé, com gordura, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 278,
+      "proteinaPor100g": 32.4
+    },
+    {
+      "numero": 345,
+      "nome": "Carne, bovina, contra-filé, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 157,
+      "proteinaPor100g": 24.0
+    },
+    {
+      "numero": 346,
+      "nome": "Carne, bovina, contra-filé, sem gordura, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 194,
+      "proteinaPor100g": 35.9
+    },
+    {
+      "numero": 347,
+      "nome": "Carne, bovina, costela, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 373,
+      "proteinaPor100g": 28.8
+    },
+    {
+      "numero": 348,
+      "nome": "Carne, bovina, costela, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 358,
+      "proteinaPor100g": 16.7
+    },
+    {
+      "numero": 349,
+      "nome": "Carne, bovina, coxão duro, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 217,
+      "proteinaPor100g": 31.9
+    },
+    {
+      "numero": 350,
+      "nome": "Carne, bovina, coxão duro, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 148,
+      "proteinaPor100g": 21.5
+    },
+    {
+      "numero": 351,
+      "nome": "Carne, bovina, coxão mole, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 219,
+      "proteinaPor100g": 32.4
+    },
+    {
+      "numero": 352,
+      "nome": "Carne, bovina, coxão mole, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 169,
+      "proteinaPor100g": 21.2
+    },
+    {
+      "numero": 353,
+      "nome": "Carne, bovina, cupim, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 330,
+      "proteinaPor100g": 28.6
+    },
+    {
+      "numero": 354,
+      "nome": "Carne, bovina, cupim, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 221,
+      "proteinaPor100g": 19.5
+    },
+    {
+      "numero": 355,
+      "nome": "Carne, bovina, fígado, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 141,
+      "proteinaPor100g": 20.7
+    },
+    {
+      "numero": 356,
+      "nome": "Carne, bovina, fígado, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 225,
+      "proteinaPor100g": 29.9
+    },
+    {
+      "numero": 357,
+      "nome": "Carne, bovina, filé mingnon, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 143,
+      "proteinaPor100g": 21.6
+    },
+    {
+      "numero": 358,
+      "nome": "Carne, bovina, filé mingnon, sem gordura, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 220,
+      "proteinaPor100g": 32.8
+    },
+    {
+      "numero": 359,
+      "nome": "Carne, bovina, flanco, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 196,
+      "proteinaPor100g": 29.4
+    },
+    {
+      "numero": 360,
+      "nome": "Carne, bovina, flanco, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 141,
+      "proteinaPor100g": 20.0
+    },
+    {
+      "numero": 361,
+      "nome": "Carne, bovina, fraldinha, com gordura, cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 338,
+      "proteinaPor100g": 24.2
+    },
+    {
+      "numero": 362,
+      "nome": "Carne, bovina, fraldinha, com gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 221,
+      "proteinaPor100g": 17.6
+    },
+    {
+      "numero": 363,
+      "nome": "Carne, bovina, lagarto, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 222,
+      "proteinaPor100g": 32.9
+    },
+    {
+      "numero": 364,
+      "nome": "Carne, bovina, lagarto, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 135,
+      "proteinaPor100g": 20.5
+    },
+    {
+      "numero": 365,
+      "nome": "Carne, bovina, língua, cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 315,
+      "proteinaPor100g": 21.4
+    },
+    {
+      "numero": 366,
+      "nome": "Carne, bovina, língua, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 215,
+      "proteinaPor100g": 17.1
+    },
+    {
+      "numero": 367,
+      "nome": "Carne, bovina, maminha, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 153,
+      "proteinaPor100g": 20.9
+    },
+    {
+      "numero": 368,
+      "nome": "Carne, bovina, maminha, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 153,
+      "proteinaPor100g": 30.7
+    },
+    {
+      "numero": 369,
+      "nome": "Carne, bovina, miolo de alcatra, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 163,
+      "proteinaPor100g": 21.6
+    },
+    {
+      "numero": 370,
+      "nome": "Carne, bovina, miolo de alcatra, sem gordura, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 241,
+      "proteinaPor100g": 31.9
+    },
+    {
+      "numero": 371,
+      "nome": "Carne, bovina, músculo, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 194,
+      "proteinaPor100g": 31.2
+    },
+    {
+      "numero": 372,
+      "nome": "Carne, bovina, músculo, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 142,
+      "proteinaPor100g": 21.6
+    },
+    {
+      "numero": 373,
+      "nome": "Carne, bovina, paleta, com gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 159,
+      "proteinaPor100g": 21.4
+    },
+    {
+      "numero": 374,
+      "nome": "Carne, bovina, paleta, sem gordura, cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 194,
+      "proteinaPor100g": 29.7
+    },
+    {
+      "numero": 375,
+      "nome": "Carne, bovina, paleta, sem gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 141,
+      "proteinaPor100g": 21.0
+    },
+    {
+      "numero": 376,
+      "nome": "Carne, bovina, patinho, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 133,
+      "proteinaPor100g": 21.7
+    },
+    {
+      "numero": 377,
+      "nome": "Carne, bovina, patinho, sem gordura, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 219,
+      "proteinaPor100g": 35.9
+    },
+    {
+      "numero": 378,
+      "nome": "Carne, bovina, peito, sem gordura, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 338,
+      "proteinaPor100g": 22.2
+    },
+    {
+      "numero": 379,
+      "nome": "Carne, bovina, peito, sem gordura, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 259,
+      "proteinaPor100g": 17.6
+    },
+    {
+      "numero": 380,
+      "nome": "Carne, bovina, picanha, com gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 213,
+      "proteinaPor100g": 18.8
+    },
+    {
+      "numero": 381,
+      "nome": "Carne, bovina, picanha, com gordura, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 289,
+      "proteinaPor100g": 26.4
+    },
+    {
+      "numero": 382,
+      "nome": "Carne, bovina, picanha, sem gordura, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 134,
+      "proteinaPor100g": 21.3
+    },
+    {
+      "numero": 383,
+      "nome": "Carne, bovina, picanha, sem gordura, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 238,
+      "proteinaPor100g": 31.9
+    },
+    {
+      "numero": 384,
+      "nome": "Carne, bovina, seca, cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 313,
+      "proteinaPor100g": 26.9
+    },
+    {
+      "numero": 385,
+      "nome": "Carne, bovina, seca, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 313,
+      "proteinaPor100g": 19.7
+    },
+    {
+      "numero": 386,
+      "nome": "Coxinha de frango, frita",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 283,
+      "proteinaPor100g": 9.6
+    },
+    {
+      "numero": 387,
+      "nome": "Croquete, de carne, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 246,
+      "proteinaPor100g": 12.0
+    },
+    {
+      "numero": 388,
+      "nome": "Croquete, de carne, frito",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 347,
+      "proteinaPor100g": 16.9
+    },
+    {
+      "numero": 389,
+      "nome": "Empada de frango, pré-cozida, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 358,
+      "proteinaPor100g": 6.9
+    },
+    {
+      "numero": 390,
+      "nome": "Empada, de frango, pré-cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 377,
+      "proteinaPor100g": 7.3
+    },
+    {
+      "numero": 391,
+      "nome": "Frango, asa, com pele, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 213,
+      "proteinaPor100g": 18.1
+    },
+    {
+      "numero": 392,
+      "nome": "Frango, caipira, inteiro, com pele, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 243,
+      "proteinaPor100g": 23.9
+    },
+    {
+      "numero": 393,
+      "nome": "Frango, caipira, inteiro, sem pele, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 196,
+      "proteinaPor100g": 29.6
+    },
+    {
+      "numero": 394,
+      "nome": "Frango, coração, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 222,
+      "proteinaPor100g": 12.6
+    },
+    {
+      "numero": 395,
+      "nome": "Frango, coração, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 207,
+      "proteinaPor100g": 22.4
+    },
+    {
+      "numero": 396,
+      "nome": "Frango, coxa, com pele, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 215,
+      "proteinaPor100g": 28.5
+    },
+    {
+      "numero": 397,
+      "nome": "Frango, coxa, com pele, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 161,
+      "proteinaPor100g": 17.1
+    },
+    {
+      "numero": 398,
+      "nome": "Frango, coxa, sem pele, cozida",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 167,
+      "proteinaPor100g": 26.9
+    },
+    {
+      "numero": 399,
+      "nome": "Frango, coxa, sem pele, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 120,
+      "proteinaPor100g": 17.8
+    },
+    {
+      "numero": 400,
+      "nome": "Frango, fígado, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 106,
+      "proteinaPor100g": 17.6
+    },
+    {
+      "numero": 401,
+      "nome": "Frango, filé, à milanesa",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 221,
+      "proteinaPor100g": 28.5
+    },
+    {
+      "numero": 402,
+      "nome": "Frango, inteiro, com pele, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 226,
+      "proteinaPor100g": 16.4
+    },
+    {
+      "numero": 403,
+      "nome": "Frango, inteiro, sem pele, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 187,
+      "proteinaPor100g": 28.0
+    },
+    {
+      "numero": 404,
+      "nome": "Frango, inteiro, sem pele, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 170,
+      "proteinaPor100g": 25.0
+    },
+    {
+      "numero": 405,
+      "nome": "Frango, inteiro, sem pele, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 129,
+      "proteinaPor100g": 20.6
+    },
+    {
+      "numero": 406,
+      "nome": "Frango, peito, com pele, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 212,
+      "proteinaPor100g": 33.4
+    },
+    {
+      "numero": 407,
+      "nome": "Frango, peito, com pele, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 149,
+      "proteinaPor100g": 20.8
+    },
+    {
+      "numero": 408,
+      "nome": "Frango, peito, sem pele, cozido",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 163,
+      "proteinaPor100g": 31.5
+    },
+    {
+      "numero": 409,
+      "nome": "Frango, peito, sem pele, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 119,
+      "proteinaPor100g": 21.5
+    },
+    {
+      "numero": 410,
+      "nome": "Frango, peito, sem pele, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 159,
+      "proteinaPor100g": 32.0
+    },
+    {
+      "numero": 411,
+      "nome": "Frango, sobrecoxa, com pele, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 260,
+      "proteinaPor100g": 28.7
+    },
+    {
+      "numero": 412,
+      "nome": "Frango, sobrecoxa, com pele, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 255,
+      "proteinaPor100g": 15.5
+    },
+    {
+      "numero": 413,
+      "nome": "Frango, sobrecoxa, sem pele, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 233,
+      "proteinaPor100g": 29.2
+    },
+    {
+      "numero": 414,
+      "nome": "Frango, sobrecoxa, sem pele, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 162,
+      "proteinaPor100g": 17.6
+    },
+    {
+      "numero": 415,
+      "nome": "Hambúrguer, bovino, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 215,
+      "proteinaPor100g": 13.2
+    },
+    {
+      "numero": 416,
+      "nome": "Hambúrguer, bovino, frito",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 258,
+      "proteinaPor100g": 20.0
+    },
+    {
+      "numero": 417,
+      "nome": "Hambúrguer, bovino, grelhado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 210,
+      "proteinaPor100g": 13.2
+    },
+    {
+      "numero": 418,
+      "nome": "Lingüiça, frango, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 218,
+      "proteinaPor100g": 14.2
+    },
+    {
+      "numero": 419,
+      "nome": "Lingüiça, frango, frita",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 245,
+      "proteinaPor100g": 18.3
+    },
+    {
+      "numero": 420,
+      "nome": "Lingüiça, frango, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 244,
+      "proteinaPor100g": 18.2
+    },
+    {
+      "numero": 421,
+      "nome": "Lingüiça, porco, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 227,
+      "proteinaPor100g": 16.1
+    },
+    {
+      "numero": 422,
+      "nome": "Lingüiça, porco, frita",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 280,
+      "proteinaPor100g": 20.5
+    },
+    {
+      "numero": 423,
+      "nome": "Lingüiça, porco, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 296,
+      "proteinaPor100g": 23.2
+    },
+    {
+      "numero": 424,
+      "nome": "Mortadela",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 269,
+      "proteinaPor100g": 12.0
+    },
+    {
+      "numero": 425,
+      "nome": "Peru, congelado, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 163,
+      "proteinaPor100g": 26.2
+    },
+    {
+      "numero": 426,
+      "nome": "Peru, congelado, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 94,
+      "proteinaPor100g": 18.1
+    },
+    {
+      "numero": 427,
+      "nome": "Porco, bisteca, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 164,
+      "proteinaPor100g": 21.5
+    },
+    {
+      "numero": 428,
+      "nome": "Porco, bisteca, frita",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 311,
+      "proteinaPor100g": 33.7
+    },
+    {
+      "numero": 429,
+      "nome": "Porco, bisteca, grelhada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 280,
+      "proteinaPor100g": 28.9
+    },
+    {
+      "numero": 430,
+      "nome": "Porco, costela, assada",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 402,
+      "proteinaPor100g": 30.2
+    },
+    {
+      "numero": 431,
+      "nome": "Porco, costela, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 256,
+      "proteinaPor100g": 18.0
+    },
+    {
+      "numero": 432,
+      "nome": "Porco, lombo, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 210,
+      "proteinaPor100g": 35.7
+    },
+    {
+      "numero": 433,
+      "nome": "Porco, lombo, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 176,
+      "proteinaPor100g": 22.6
+    },
+    {
+      "numero": 434,
+      "nome": "Porco, orelha, salgada, crua",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 258,
+      "proteinaPor100g": 18.5
+    },
+    {
+      "numero": 435,
+      "nome": "Porco, pernil, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 262,
+      "proteinaPor100g": 32.1
+    },
+    {
+      "numero": 436,
+      "nome": "Porco, pernil, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 186,
+      "proteinaPor100g": 20.1
+    },
+    {
+      "numero": 437,
+      "nome": "Porco, rabo, salgado, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 377,
+      "proteinaPor100g": 15.6
+    },
+    {
+      "numero": 438,
+      "nome": "Presunto, com capa de gordura",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 128,
+      "proteinaPor100g": 14.4
+    },
+    {
+      "numero": 439,
+      "nome": "Presunto, sem capa de gordura",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 94,
+      "proteinaPor100g": 14.3
+    },
+    {
+      "numero": 440,
+      "nome": "Quibe, assado",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 136,
+      "proteinaPor100g": 14.6
+    },
+    {
+      "numero": 441,
+      "nome": "Quibe, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 109,
+      "proteinaPor100g": 12.4
+    },
+    {
+      "numero": 442,
+      "nome": "Quibe, frito",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 254,
+      "proteinaPor100g": 14.9
+    },
+    {
+      "numero": 443,
+      "nome": "Salame",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 398,
+      "proteinaPor100g": 25.8
+    },
+    {
+      "numero": 444,
+      "nome": "Toucinho, cru",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 593,
+      "proteinaPor100g": 11.5
+    },
+    {
+      "numero": 445,
+      "nome": "Toucinho, frito",
+      "categoria": "Carnes e derivados",
+      "kcalPor100g": 697,
+      "proteinaPor100g": 27.3
+    },
+    {
+      "numero": 446,
+      "nome": "Bebida láctea, pêssego",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 55,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 447,
+      "nome": "Creme de Leite",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 221,
+      "proteinaPor100g": 1.5
+    },
+    {
+      "numero": 448,
+      "nome": "Iogurte, natural",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 51,
+      "proteinaPor100g": 4.1
+    },
+    {
+      "numero": 449,
+      "nome": "Iogurte, natural, desnatado",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 3.8
+    },
+    {
+      "numero": 451,
+      "nome": "Iogurte, sabor morango",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 70,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 452,
+      "nome": "Iogurte, sabor pêssego",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 68,
+      "proteinaPor100g": 2.5
+    },
+    {
+      "numero": 453,
+      "nome": "Leite, condensado",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 313,
+      "proteinaPor100g": 7.7
+    },
+    {
+      "numero": 454,
+      "nome": "Leite, de cabra",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 66,
+      "proteinaPor100g": 3.1
+    },
+    {
+      "numero": 455,
+      "nome": "Leite, de vaca, achocolatado",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 83,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 456,
+      "nome": "Leite, de vaca, desnatado, pó",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 362,
+      "proteinaPor100g": 34.7
+    },
+    {
+      "numero": 459,
+      "nome": "Leite, de vaca, integral, pó",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 497,
+      "proteinaPor100g": 25.4
+    },
+    {
+      "numero": 460,
+      "nome": "Leite, fermentado",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 70,
+      "proteinaPor100g": 1.9
+    },
+    {
+      "numero": 461,
+      "nome": "Queijo, minas, frescal",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 264,
+      "proteinaPor100g": 17.4
+    },
+    {
+      "numero": 462,
+      "nome": "Queijo, minas, meia cura",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 321,
+      "proteinaPor100g": 21.2
+    },
+    {
+      "numero": 463,
+      "nome": "Queijo, mozarela",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 330,
+      "proteinaPor100g": 22.6
+    },
+    {
+      "numero": 464,
+      "nome": "Queijo, parmesão",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 453,
+      "proteinaPor100g": 35.6
+    },
+    {
+      "numero": 465,
+      "nome": "Queijo, pasteurizado",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 303,
+      "proteinaPor100g": 9.4
+    },
+    {
+      "numero": 466,
+      "nome": "Queijo, petit suisse, morango",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 121,
+      "proteinaPor100g": 5.8
+    },
+    {
+      "numero": 467,
+      "nome": "Queijo, prato",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 360,
+      "proteinaPor100g": 22.7
+    },
+    {
+      "numero": 468,
+      "nome": "Queijo, requeijão, cremoso",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 257,
+      "proteinaPor100g": 9.6
+    },
+    {
+      "numero": 469,
+      "nome": "Queijo, ricota",
+      "categoria": "Leite e derivados",
+      "kcalPor100g": 140,
+      "proteinaPor100g": 12.6
+    },
+    {
+      "numero": 470,
+      "nome": "Bebida isotônica, sabores variados",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 26,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 471,
+      "nome": "Café, infusão 10%",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 9,
+      "proteinaPor100g": 0.7
+    },
+    {
+      "numero": 472,
+      "nome": "Cana, aguardente",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 216,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 473,
+      "nome": "Cana, caldo de",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 65,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 474,
+      "nome": "Cerveja, pilsen",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 41,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 475,
+      "nome": "Chá, erva-doce, infusão 5%",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 1,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 476,
+      "nome": "Chá, mate, infusão 5%",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 3,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 477,
+      "nome": "Chá, preto, infusão 5%",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 2,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 478,
+      "nome": "Coco, água de",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 22,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 479,
+      "nome": "Refrigerante, tipo água tônica",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 31,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 480,
+      "nome": "Refrigerante, tipo cola",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 34,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 481,
+      "nome": "Refrigerante, tipo guaraná",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 482,
+      "nome": "Refrigerante, tipo laranja",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 46,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 483,
+      "nome": "Refrigerante, tipo limão",
+      "categoria": "Bebidas (alcoólicas e não alcoólicas)",
+      "kcalPor100g": 40,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 484,
+      "nome": "Omelete, de queijo",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 268,
+      "proteinaPor100g": 15.6
+    },
+    {
+      "numero": 485,
+      "nome": "Ovo, de codorna, inteiro, cru",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 177,
+      "proteinaPor100g": 13.7
+    },
+    {
+      "numero": 486,
+      "nome": "Ovo, de galinha, clara, cozida/10minutos",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 59,
+      "proteinaPor100g": 13.4
+    },
+    {
+      "numero": 487,
+      "nome": "Ovo, de galinha, gema, cozida/10minutos",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 353,
+      "proteinaPor100g": 15.9
+    },
+    {
+      "numero": 488,
+      "nome": "Ovo, de galinha, inteiro, cozido/10minutos",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 146,
+      "proteinaPor100g": 13.3
+    },
+    {
+      "numero": 489,
+      "nome": "Ovo, de galinha, inteiro, cru",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 143,
+      "proteinaPor100g": 13.0
+    },
+    {
+      "numero": 490,
+      "nome": "Ovo, de galinha, inteiro, frito",
+      "categoria": "Ovos e derivados",
+      "kcalPor100g": 240,
+      "proteinaPor100g": 15.6
+    },
+    {
+      "numero": 491,
+      "nome": "Achocolatado, pó",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 401,
+      "proteinaPor100g": 4.2
+    },
+    {
+      "numero": 492,
+      "nome": "Açúcar, cristal",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 387,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 493,
+      "nome": "Açúcar, mascavo",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 369,
+      "proteinaPor100g": 0.8
+    },
+    {
+      "numero": 494,
+      "nome": "Açúcar, refinado",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 387,
+      "proteinaPor100g": 0.3
+    },
+    {
+      "numero": 495,
+      "nome": "Chocolate, ao leite",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 540,
+      "proteinaPor100g": 7.2
+    },
+    {
+      "numero": 496,
+      "nome": "Chocolate, ao leite, com castanha do Pará",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 559,
+      "proteinaPor100g": 7.4
+    },
+    {
+      "numero": 497,
+      "nome": "Chocolate, ao leite, dietético",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 557,
+      "proteinaPor100g": 6.9
+    },
+    {
+      "numero": 498,
+      "nome": "Chocolate, meio amargo",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 475,
+      "proteinaPor100g": 4.9
+    },
+    {
+      "numero": 499,
+      "nome": "Cocada branca",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 449,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 500,
+      "nome": "Doce, de abóbora, cremoso",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 199,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 501,
+      "nome": "Doce, de leite, cremoso",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 306,
+      "proteinaPor100g": 5.5
+    },
+    {
+      "numero": 502,
+      "nome": "Geléia, mocotó, natural",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 106,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 503,
+      "nome": "Glicose de milho",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 292,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 504,
+      "nome": "Maria mole",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 301,
+      "proteinaPor100g": 3.8
+    },
+    {
+      "numero": 505,
+      "nome": "Maria mole, coco queimado",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 307,
+      "proteinaPor100g": 3.9
+    },
+    {
+      "numero": 506,
+      "nome": "Marmelada",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 257,
+      "proteinaPor100g": 0.4
+    },
+    {
+      "numero": 507,
+      "nome": "Mel, de abelha",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 309,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 508,
+      "nome": "Melado",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 297,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 509,
+      "nome": "Quindim",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 411,
+      "proteinaPor100g": 4.7
+    },
+    {
+      "numero": 510,
+      "nome": "Rapadura",
+      "categoria": "Produtos açucarados",
+      "kcalPor100g": 352,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 511,
+      "nome": "Café, pó, torrado",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 419,
+      "proteinaPor100g": 14.7
+    },
+    {
+      "numero": 512,
+      "nome": "Capuccino, pó",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 417,
+      "proteinaPor100g": 11.3
+    },
+    {
+      "numero": 513,
+      "nome": "Fermento em pó, químico",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 90,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 514,
+      "nome": "Fermento, biológico, levedura, tablete",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 90,
+      "proteinaPor100g": 17.0
+    },
+    {
+      "numero": 515,
+      "nome": "Gelatina, sabores variados, pó",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 380,
+      "proteinaPor100g": 8.9
+    },
+    {
+      "numero": 516,
+      "nome": "Sal, dietético",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 0,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 517,
+      "nome": "Sal, grosso",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 0,
+      "proteinaPor100g": 0.0
+    },
+    {
+      "numero": 518,
+      "nome": "Shoyu",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 61,
+      "proteinaPor100g": 3.3
+    },
+    {
+      "numero": 519,
+      "nome": "Tempero a base de sal",
+      "categoria": "Miscelâneas",
+      "kcalPor100g": 21,
+      "proteinaPor100g": 2.7
+    },
+    {
+      "numero": 520,
+      "nome": "Azeitona, preta, conserva",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 194,
+      "proteinaPor100g": 1.2
+    },
+    {
+      "numero": 521,
+      "nome": "Azeitona, verde, conserva",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 137,
+      "proteinaPor100g": 0.9
+    },
+    {
+      "numero": 522,
+      "nome": "Chantilly, spray, com gordura vegetal",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 315,
+      "proteinaPor100g": 0.5
+    },
+    {
+      "numero": 523,
+      "nome": "Leite, de coco",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 166,
+      "proteinaPor100g": 1.0
+    },
+    {
+      "numero": 524,
+      "nome": "Maionese, tradicional com ovos",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 302,
+      "proteinaPor100g": 0.6
+    },
+    {
+      "numero": 525,
+      "nome": "Acarajé",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 289,
+      "proteinaPor100g": 8.3
+    },
+    {
+      "numero": 526,
+      "nome": "Arroz carreteiro",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 154,
+      "proteinaPor100g": 10.8
+    },
+    {
+      "numero": 527,
+      "nome": "Baião de dois, arroz e feijão-de-corda",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 136,
+      "proteinaPor100g": 6.2
+    },
+    {
+      "numero": 528,
+      "nome": "Barreado",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 165,
+      "proteinaPor100g": 18.3
+    },
+    {
+      "numero": 529,
+      "nome": "Bife à cavalo, com contra filé",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 291,
+      "proteinaPor100g": 23.7
+    },
+    {
+      "numero": 530,
+      "nome": "Bolinho de arroz",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 274,
+      "proteinaPor100g": 8.0
+    },
+    {
+      "numero": 531,
+      "nome": "Camarão à baiana",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 101,
+      "proteinaPor100g": 7.9
+    },
+    {
+      "numero": 532,
+      "nome": "Charuto, de repolho",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 78,
+      "proteinaPor100g": 6.8
+    },
+    {
+      "numero": 533,
+      "nome": "Cuscuz, de milho, cozido com sal",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 113,
+      "proteinaPor100g": 2.2
+    },
+    {
+      "numero": 534,
+      "nome": "Cuscuz, paulista",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 142,
+      "proteinaPor100g": 2.6
+    },
+    {
+      "numero": 535,
+      "nome": "Cuxá, molho",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 80,
+      "proteinaPor100g": 5.6
+    },
+    {
+      "numero": 536,
+      "nome": "Dobradinha",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 125,
+      "proteinaPor100g": 19.8
+    },
+    {
+      "numero": 537,
+      "nome": "Estrogonofe de carne",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 173,
+      "proteinaPor100g": 15.0
+    },
+    {
+      "numero": 538,
+      "nome": "Estrogonofe de frango",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 157,
+      "proteinaPor100g": 17.6
+    },
+    {
+      "numero": 539,
+      "nome": "Feijão tropeiro mineiro",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 152,
+      "proteinaPor100g": 10.2
+    },
+    {
+      "numero": 540,
+      "nome": "Feijoada",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 117,
+      "proteinaPor100g": 8.7
+    },
+    {
+      "numero": 541,
+      "nome": "Frango, com açafrão",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 113,
+      "proteinaPor100g": 9.7
+    },
+    {
+      "numero": 542,
+      "nome": "Macarrão, molho bolognesa",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 120,
+      "proteinaPor100g": 4.9
+    },
+    {
+      "numero": 543,
+      "nome": "Maniçoba",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 134,
+      "proteinaPor100g": 10.0
+    },
+    {
+      "numero": 544,
+      "nome": "Quibebe",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 86,
+      "proteinaPor100g": 8.6
+    },
+    {
+      "numero": 545,
+      "nome": "Salada, de legumes, com maionese",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 96,
+      "proteinaPor100g": 1.1
+    },
+    {
+      "numero": 546,
+      "nome": "Salada, de legumes, cozida no vapor",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 35,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 547,
+      "nome": "Salpicão, de frango",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 148,
+      "proteinaPor100g": 13.9
+    },
+    {
+      "numero": 548,
+      "nome": "Sarapatel",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 123,
+      "proteinaPor100g": 18.5
+    },
+    {
+      "numero": 549,
+      "nome": "Tabule",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 57,
+      "proteinaPor100g": 2.0
+    },
+    {
+      "numero": 550,
+      "nome": "Tacacá",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 47,
+      "proteinaPor100g": 7.0
+    },
+    {
+      "numero": 551,
+      "nome": "Tapioca, com manteiga",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 348,
+      "proteinaPor100g": 0.1
+    },
+    {
+      "numero": 552,
+      "nome": "Tucupi, com pimenta-de-cheiro",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 27,
+      "proteinaPor100g": 2.1
+    },
+    {
+      "numero": 553,
+      "nome": "Vaca atolada",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 145,
+      "proteinaPor100g": 5.1
+    },
+    {
+      "numero": 554,
+      "nome": "Vatapá",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 255,
+      "proteinaPor100g": 6.0
+    },
+    {
+      "numero": 555,
+      "nome": "Virado à paulista",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 307,
+      "proteinaPor100g": 10.2
+    },
+    {
+      "numero": 556,
+      "nome": "Yakisoba",
+      "categoria": "Outros alimentos industrializados",
+      "kcalPor100g": 113,
+      "proteinaPor100g": 7.5
+    },
+    {
+      "numero": 557,
+      "nome": "Amendoim, grão, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 544,
+      "proteinaPor100g": 27.2
+    },
+    {
+      "numero": 558,
+      "nome": "Amendoim, torrado, salgado",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 606,
+      "proteinaPor100g": 22.5
+    },
+    {
+      "numero": 559,
+      "nome": "Ervilha, em vagem",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 88,
+      "proteinaPor100g": 7.5
+    },
+    {
+      "numero": 560,
+      "nome": "Ervilha, enlatada, drenada",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 74,
+      "proteinaPor100g": 4.6
+    },
+    {
+      "numero": 561,
+      "nome": "Feijão, carioca, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 76,
+      "proteinaPor100g": 4.8
+    },
+    {
+      "numero": 562,
+      "nome": "Feijão, carioca, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 329,
+      "proteinaPor100g": 20.0
+    },
+    {
+      "numero": 563,
+      "nome": "Feijão, fradinho, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 78,
+      "proteinaPor100g": 5.1
+    },
+    {
+      "numero": 564,
+      "nome": "Feijão, fradinho, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 339,
+      "proteinaPor100g": 20.2
+    },
+    {
+      "numero": 565,
+      "nome": "Feijão, jalo, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 93,
+      "proteinaPor100g": 6.1
+    },
+    {
+      "numero": 566,
+      "nome": "Feijão, jalo, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 328,
+      "proteinaPor100g": 20.1
+    },
+    {
+      "numero": 567,
+      "nome": "Feijão, preto, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 77,
+      "proteinaPor100g": 4.5
+    },
+    {
+      "numero": 568,
+      "nome": "Feijão, preto, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 324,
+      "proteinaPor100g": 21.3
+    },
+    {
+      "numero": 569,
+      "nome": "Feijão, rajado, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 85,
+      "proteinaPor100g": 5.5
+    },
+    {
+      "numero": 570,
+      "nome": "Feijão, rajado, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 326,
+      "proteinaPor100g": 17.3
+    },
+    {
+      "numero": 571,
+      "nome": "Feijão, rosinha, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 68,
+      "proteinaPor100g": 4.5
+    },
+    {
+      "numero": 572,
+      "nome": "Feijão, rosinha, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 337,
+      "proteinaPor100g": 20.9
+    },
+    {
+      "numero": 573,
+      "nome": "Feijão, roxo, cozido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 77,
+      "proteinaPor100g": 5.7
+    },
+    {
+      "numero": 574,
+      "nome": "Feijão, roxo, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 331,
+      "proteinaPor100g": 22.2
+    },
+    {
+      "numero": 575,
+      "nome": "Grão-de-bico, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 355,
+      "proteinaPor100g": 21.2
+    },
+    {
+      "numero": 576,
+      "nome": "Guandu, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 344,
+      "proteinaPor100g": 19.0
+    },
+    {
+      "numero": 577,
+      "nome": "Lentilha, cozida",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 93,
+      "proteinaPor100g": 6.3
+    },
+    {
+      "numero": 578,
+      "nome": "Lentilha, crua",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 339,
+      "proteinaPor100g": 23.2
+    },
+    {
+      "numero": 579,
+      "nome": "Paçoca, amendoim",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 487,
+      "proteinaPor100g": 16.0
+    },
+    {
+      "numero": 580,
+      "nome": "Pé-de-moleque, amendoim",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 503,
+      "proteinaPor100g": 13.2
+    },
+    {
+      "numero": 581,
+      "nome": "Soja, farinha",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 404,
+      "proteinaPor100g": 36.0
+    },
+    {
+      "numero": 582,
+      "nome": "Soja, extrato solúvel, natural, fluido",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 39,
+      "proteinaPor100g": 2.4
+    },
+    {
+      "numero": 583,
+      "nome": "Soja, extrato solúvel, pó",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 459,
+      "proteinaPor100g": 35.7
+    },
+    {
+      "numero": 584,
+      "nome": "Soja, queijo (tofu)",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 64,
+      "proteinaPor100g": 6.6
+    },
+    {
+      "numero": 585,
+      "nome": "Tremoço, cru",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 381,
+      "proteinaPor100g": 33.6
+    },
+    {
+      "numero": 586,
+      "nome": "Tremoço, em conserva",
+      "categoria": "Leguminosas e derivados",
+      "kcalPor100g": 121,
+      "proteinaPor100g": 11.1
+    },
+    {
+      "numero": 587,
+      "nome": "Amêndoa, torrada, salgada",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 581,
+      "proteinaPor100g": 18.6
+    },
+    {
+      "numero": 588,
+      "nome": "Castanha-de-caju, torrada, salgada",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 570,
+      "proteinaPor100g": 18.5
+    },
+    {
+      "numero": 589,
+      "nome": "Castanha-do-Brasil, crua",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 643,
+      "proteinaPor100g": 14.5
+    },
+    {
+      "numero": 590,
+      "nome": "Coco, cru",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 406,
+      "proteinaPor100g": 3.7
+    },
+    {
+      "numero": 592,
+      "nome": "Farinha, de mesocarpo de babaçu, crua",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 329,
+      "proteinaPor100g": 1.4
+    },
+    {
+      "numero": 593,
+      "nome": "Gergelim, semente",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 584,
+      "proteinaPor100g": 21.2
+    },
+    {
+      "numero": 594,
+      "nome": "Linhaça, semente",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 495,
+      "proteinaPor100g": 14.1
+    },
+    {
+      "numero": 595,
+      "nome": "Pinhão, cozido",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 174,
+      "proteinaPor100g": 3.0
+    },
+    {
+      "numero": 596,
+      "nome": "Pupunha, cozida",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 219,
+      "proteinaPor100g": 2.5
+    },
+    {
+      "numero": 597,
+      "nome": "Noz, crua",
+      "categoria": "Nozes e sementes",
+      "kcalPor100g": 620,
+      "proteinaPor100g": 14.0
+    }
+  ]
+}
