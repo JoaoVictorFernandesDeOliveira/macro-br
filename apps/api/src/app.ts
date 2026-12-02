@@ -5,6 +5,7 @@ import { registerAccountRoutes } from './modules/account.js';
 import { registerAssessmentRoutes } from './modules/assessment.js';
 import { registerMeRoutes } from './modules/me.js';
 import { registerSignupRoutes } from './modules/signup.js';
+import { registerTrackingRoutes } from './modules/tracking.js';
 import type { AppEnv } from './types.js';
 
 export interface AppDeps {
@@ -48,6 +49,7 @@ export function createApp({ db, auth }: AppDeps) {
   registerMeRoutes(app);
   registerAccountRoutes(app);
   registerAssessmentRoutes(app);
+  registerTrackingRoutes(app);
 
   app.doc('/v1/openapi.json', {
     openapi: '3.1.0',
