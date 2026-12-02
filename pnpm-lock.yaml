@@ -218,6 +218,9 @@ importers:
       '@macro-br/contracts':
         specifier: workspace:*
         version: link:../../packages/contracts
+      '@macro-br/core':
+        specifier: workspace:*
+        version: link:../../packages/core
       '@macro-br/db':
         specifier: workspace:*
         version: link:../../packages/db
