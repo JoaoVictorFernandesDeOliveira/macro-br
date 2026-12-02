@@ -1,25 +1,14 @@
 import { createRoute, type OpenAPIHono, z } from '@hono/zod-openapi';
-import { consentSchema } from '@macro-br/contracts';
+import { CURRENT_TERMS_VERSION, signupSchema } from '@macro-br/contracts';
 import { consents, deleteUserAccount } from '@macro-br/db';
-import { MIN_PASSWORD_LENGTH } from '../auth.js';
 import type { AppEnv } from '../types.js';
-
-export const signupBodySchema = z.strictObject({
-  name: z.string().trim().max(100).default(''),
-  email: z.email('E-mail inválido'),
-  password: z
-    .string()
-    .min(MIN_PASSWORD_LENGTH, `A senha precisa ter pelo menos ${MIN_PASSWORD_LENGTH} caracteres`)
-    .max(128, 'A senha pode ter no máximo 128 caracteres'),
-  consent: consentSchema,
-});
 
 const signupRoute = createRoute({
   method: 'post',
   path: '/v1/cadastro',
   summary: 'Cria a conta com os consentimentos da LGPD e já faz o login',
   request: {
-    body: { content: { 'application/json': { schema: signupBodySchema } }, required: true },
+    body: { content: { 'application/json': { schema: signupSchema } }, required: true },
   },
   responses: {
     201: {
@@ -32,7 +21,7 @@ const signupRoute = createRoute({
         },
       },
     },
-    400: { description: 'Dados inválidos ou sem consentimento' },
+    400: { description: 'Dados inválidos, sem consentimento ou termos desatualizados' },
     409: { description: 'E-mail já cadastrado' },
   },
 });
@@ -40,6 +29,17 @@ const signupRoute = createRoute({
 export function registerSignupRoutes(app: OpenAPIHono<AppEnv>) {
   app.openapi(signupRoute, async (c) => {
     const body = c.req.valid('json');
+    /* O aceite precisa ser da versão atual dos termos: é ela que a pessoa leu. */
+    if (body.consent.termsVersion !== CURRENT_TERMS_VERSION) {
+      return c.json(
+        {
+          error: 'termos_desatualizados',
+          message: 'Os termos mudaram. Leia a versão atual e aceite de novo.',
+          currentTermsVersion: CURRENT_TERMS_VERSION,
+        },
+        400,
+      );
+    }
     const auth = c.get('auth');
     const db = c.get('db');
 

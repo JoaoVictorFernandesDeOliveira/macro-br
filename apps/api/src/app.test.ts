@@ -1,3 +1,4 @@
+import { CURRENT_TERMS_VERSION } from '@macro-br/contracts';
 import { accounts, consents, users } from '@macro-br/db';
 import { createTestDb, type TestDb } from '@macro-br/db/testing';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -27,7 +28,11 @@ afterEach(async () => {
   await close();
 });
 
-const consentimento = { termsVersion: '2026-12-01', acceptedTerms: true, acceptedHealthData: true };
+const consentimento = {
+  termsVersion: CURRENT_TERMS_VERSION,
+  acceptedTerms: true,
+  acceptedHealthData: true,
+};
 const cadastroValido = {
   name: 'Exemplo',
   email: 'exemplo@macrobr.dev',
@@ -71,7 +76,7 @@ describe('POST /v1/cadastro', () => {
     expect(cookieFrom(res)).toContain('session_token');
 
     const [consent] = await db.select().from(consents);
-    expect(consent).toMatchObject({ userId: body.user.id, termsVersion: '2026-12-01' });
+    expect(consent).toMatchObject({ userId: body.user.id, termsVersion: CURRENT_TERMS_VERSION });
   });
 
   it('guarda só o hash da senha, nunca a senha', async () => {
@@ -81,6 +86,19 @@ describe('POST /v1/cadastro', () => {
     expect(account?.providerId).toBe('credential');
     expect(account?.password).toBeTruthy();
     expect(account?.password).not.toContain('senha-forte-123');
+  });
+
+  it('rejeita aceite de uma versão antiga dos termos', async () => {
+    const res = await post('/v1/cadastro', {
+      ...cadastroValido,
+      consent: { ...consentimento, termsVersion: '2020-01-01' },
+    });
+
+    expect(res.status).toBe(400);
+    expect(await res.json()).toMatchObject({
+      error: 'termos_desatualizados',
+      currentTermsVersion: CURRENT_TERMS_VERSION,
+    });
   });
 
   it('rejeita cadastro sem autorizar os dados de saúde', async () => {

@@ -155,6 +155,7 @@ O app guarda dados de saúde (peso, altura, % de gordura, medidas e condições 
   - ☐ Autorizo o MacroBR a guardar meus **dados de saúde** (peso, altura, % de gordura, medidas e condições de saúde) **para calcular minhas metas e mostrar meu progresso**. Esses dados não são vendidos nem compartilhados. Posso exportar ou apagar tudo a qualquer momento em *Configurações*.
 - O consentimento para dados de saúde é **específico e destacado** (art. 11, I). Sem ele o app não consegue calcular as metas, e a tela explica isso.
 - **Registro do aceite:** data/hora e versão dos termos aceitos ficam guardadas. Se os termos mudarem, o app pede o aceite de novo.
+- **Textos:** os Termos de Uso e a Política de Privacidade ficam em `apps/app/src/legal/`, e a versão atual em `CURRENT_TERMS_VERSION` (`packages/contracts`). A API só aceita cadastro com a versão atual.
 - **Configurações → Privacidade:**
   - **Exportar meus dados** (JSON/CSV);
   - **Revogar consentimento**;

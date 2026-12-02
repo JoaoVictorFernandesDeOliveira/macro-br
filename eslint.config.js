@@ -27,6 +27,12 @@ export default defineConfig([
     },
   },
   {
+    /* Configuração do Metro: o Expo carrega esse arquivo como CommonJS (require). */
+    files: ['apps/app/metro.config.js'],
+    languageOptions: { sourceType: 'commonjs' },
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
+  },
+  {
     /* O app roda no navegador e no celular. */
     files: ['apps/app/**/*.{ts,tsx}'],
     languageOptions: {

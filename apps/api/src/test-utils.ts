@@ -1,3 +1,4 @@
+import { CURRENT_TERMS_VERSION } from '@macro-br/contracts';
 import { createTestDb, type TestDb } from '@macro-br/db/testing';
 import { createApp, type App } from './app.js';
 import { createAuth } from './auth.js';
@@ -39,7 +40,7 @@ export async function signUp(app: App, email = 'exemplo@macrobr.dev'): Promise<s
     name: 'Exemplo',
     email,
     password: 'senha-forte-123',
-    consent: { termsVersion: '2026-12-01', acceptedTerms: true, acceptedHealthData: true },
+    consent: { termsVersion: CURRENT_TERMS_VERSION, acceptedTerms: true, acceptedHealthData: true },
   });
   if (res.status !== 201) throw new Error(`cadastro falhou: ${res.status}`);
   return res.headers
