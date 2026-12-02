@@ -198,6 +198,13 @@ describe('documentação', () => {
     const res = await get('/v1/openapi.json');
     const doc = (await res.json()) as { paths: Record<string, unknown> };
 
-    expect(Object.keys(doc.paths).sort()).toEqual(['/v1/cadastro', '/v1/conta', '/v1/eu']);
+    expect(Object.keys(doc.paths).sort()).toEqual([
+      '/v1/avaliacao',
+      '/v1/avaliacao/atual',
+      '/v1/cadastro',
+      '/v1/conta',
+      '/v1/eu',
+      '/v1/metas-profissional',
+    ]);
   });
 });

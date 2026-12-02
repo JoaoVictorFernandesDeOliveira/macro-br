@@ -2,6 +2,7 @@ import { OpenAPIHono } from '@hono/zod-openapi';
 import type { Database } from '@macro-br/db';
 import type { Auth } from './auth.js';
 import { registerAccountRoutes } from './modules/account.js';
+import { registerAssessmentRoutes } from './modules/assessment.js';
 import { registerMeRoutes } from './modules/me.js';
 import { registerSignupRoutes } from './modules/signup.js';
 import type { AppEnv } from './types.js';
@@ -46,6 +47,7 @@ export function createApp({ db, auth }: AppDeps) {
   registerSignupRoutes(app);
   registerMeRoutes(app);
   registerAccountRoutes(app);
+  registerAssessmentRoutes(app);
 
   app.doc('/v1/openapi.json', {
     openapi: '3.1.0',
