@@ -205,6 +205,7 @@ describe('documentação', () => {
       '/v1/avaliacao/atual',
       '/v1/cadastro',
       '/v1/conta',
+      '/v1/conta/exportar',
       '/v1/eu',
       '/v1/metas-profissional',
       '/v1/refeicoes',
