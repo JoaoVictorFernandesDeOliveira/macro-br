@@ -199,6 +199,8 @@ describe('documentação', () => {
     const doc = (await res.json()) as { paths: Record<string, unknown> };
 
     expect(Object.keys(doc.paths).sort()).toEqual([
+      '/v1/alimentos',
+      '/v1/alimentos/{id}',
       '/v1/avaliacao',
       '/v1/avaliacao/atual',
       '/v1/cadastro',

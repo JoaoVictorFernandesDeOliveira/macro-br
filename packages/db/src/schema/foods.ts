@@ -13,6 +13,10 @@ export const foods = pgTable(
     id: text('id').primaryKey(),
     source: foodSourceEnum('source').notNull(),
     name: text('name').notNull(),
+    /** Nome sem acentos e em minúsculas, para a busca ("pao frances" acha "Pão, trigo, francês"). */
+    searchName: text('search_name').notNull().default(''),
+    /** Categoria da fonte (ex.: "Cereais e derivados"). */
+    category: text('category'),
     /** Só para alimentos cadastrados pelo próprio usuário. */
     ownerUserId: uuid('owner_user_id').references(() => users.id, { onDelete: 'cascade' }),
     kcalPer100g: numeric('kcal_per_100g', { precision: 6, scale: 1, mode: 'number' }).notNull(),
@@ -26,6 +30,7 @@ export const foods = pgTable(
   },
   (t) => [
     index('foods_name_idx').on(t.name),
+    index('foods_search_name_idx').on(t.searchName),
     check('foods_user_owner', sql`(${t.source} = 'user') = (${t.ownerUserId} is not null)`),
     check('foods_values', sql`${t.kcalPer100g} >= 0 and ${t.proteinPer100g} >= 0`),
   ],

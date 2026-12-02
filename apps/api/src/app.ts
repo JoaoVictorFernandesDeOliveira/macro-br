@@ -3,6 +3,7 @@ import type { Database } from '@macro-br/db';
 import type { Auth } from './auth.js';
 import { registerAccountRoutes } from './modules/account.js';
 import { registerAssessmentRoutes } from './modules/assessment.js';
+import { registerFoodRoutes } from './modules/foods.js';
 import { registerMeRoutes } from './modules/me.js';
 import { registerSignupRoutes } from './modules/signup.js';
 import { registerTrackingRoutes } from './modules/tracking.js';
@@ -50,6 +51,7 @@ export function createApp({ db, auth }: AppDeps) {
   registerAccountRoutes(app);
   registerAssessmentRoutes(app);
   registerTrackingRoutes(app);
+  registerFoodRoutes(app);
 
   app.doc('/v1/openapi.json', {
     openapi: '3.1.0',
