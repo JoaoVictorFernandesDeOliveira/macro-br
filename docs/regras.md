@@ -15,10 +15,11 @@ Veja também a decisão [ADR 0003 — Regras de cálculo versionadas](decisoes/0
 
 ## Regras em uso
 
-| Regra                                 | Versão | O que calcula                            | Valor                                         | Para quem                                              | Fontes                                          | Código                                                                          |
-| ------------------------------------- | ------ | ---------------------------------------- | --------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------- |
-| `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia | Equação de Mifflin-St Jeor, com faixa de ±10% | Adultos saudáveis (estudo com pessoas de 19 a 78 anos) | Mifflin et al., 1990; Frankenfield et al., 2005 | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
-| `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia         | 1,6 g/kg/dia                                  | Adultos saudáveis que fazem musculação                 | Morton et al., 2018                             | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
+| Regra                                 | Versão | O que calcula                                  | Valor                                         | Para quem                                                                 | Fontes                                          | Código                                                                          |
+| ------------------------------------- | ------ | ---------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------- |
+| `bmr-mifflin-st-jeor`                 | v1     | Taxa metabólica basal (TMB), em kcal/dia       | Equação de Mifflin-St Jeor, com faixa de ±10% | Adultos saudáveis (estudo com pessoas de 19 a 78 anos)                    | Mifflin et al., 1990; Frankenfield et al., 2005 | [`v1.ts`](../packages/core/src/rules/bmr-mifflin-st-jeor/v1.ts)                 |
+| `protein-minimum-resistance-training` | v1     | Proteína mínima diária, em g/dia               | 1,6 g/kg/dia                                  | Adultos saudáveis que fazem musculação                                    | Morton et al., 2018                             | [`v1.ts`](../packages/core/src/rules/protein-minimum-resistance-training/v1.ts) |
+| `food-composition-uncertainty`        | v1     | Faixa das calorias e da proteína das refeições | ±10% em volta do valor da tabela              | Refeições calculadas pela tabela de alimentos, com a quantidade em gramas | Levine et al., 1987                             | [`v1.ts`](../packages/core/src/rules/food-composition-uncertainty/v1.ts)        |
 
 ---
 
@@ -102,3 +103,33 @@ Estas regras estão no README e ainda serão implementadas. As fontes abaixo sã
 3. Escrever os testes com exemplos conferidos à mão.
 4. Registrar a regra em `packages/core/src/rules/index.ts`. **Nunca apagar versões antigas.**
 5. Atualizar este documento: tabela "Regras em uso", seção da regra e histórico.
+
+### `food-composition-uncertainty` — Margem de erro da tabela de alimentos
+
+**Valor (v1):** as calorias e a proteína de cada refeição (e do dia) aparecem como faixa de **±10%** em volta do valor calculado pela tabela.
+
+**Por quê:** a tabela (TACO) dá um valor médio por 100 g, mas o alimento de verdade varia (safra, marca, receita). Levine et al. (1987) pesaram a comida de 50 pacientes e compararam o cálculo pela tabela com a análise dos alimentos: a diferença média foi de **9,1% na energia** e **8,0% na proteína**. Chiplonkar & Agte (2007) acharam diferenças da mesma ordem no nível do dia (cerca de 8% na energia e 12% na proteína), o que confirma que ±10% é uma margem realista. Essa margem cobre só a tabela: errar o peso da porção (sem balança) aumenta o erro.
+
+**Como é aplicada:** cada alimento é calculado pela quantidade (`kcal por 100 g × gramas ÷ 100`), os alimentos são somados e a faixa é aplicada no total. O arredondamento é feito só no fim: kcal inteiro, proteína com 1 casa.
+
+**Modo de preparo:** por enquanto só é guardado. A TACO já tem entradas separadas para cru, cozido, grelhado e frito, então o valor vem do alimento escolhido. Somar o óleo de uma fritura, por exemplo, vai precisar de uma regra com fonte própria.
+
+**Exemplos (estão nos testes)**
+
+| Refeição                                        | Tabela          | Faixa (±10%)             |
+| ----------------------------------------------- | --------------- | ------------------------ |
+| 100 g de pão francês                            | 300 kcal, 8,0 g | 270–330 kcal, 7,2–8,8 g  |
+| 200 g de arroz tipo 1 + 100 g de feijão carioca | 332 kcal, 9,8 g | 299–365 kcal, 8,8–10,8 g |
+
+**Fontes**
+
+- Levine JA, Madden AM, Morgan MY. Validation of a computer based system for assessing dietary intake. _Br Med J (Clin Res Ed)_. 1987;295(6594):369-372. doi:[10.1136/bmj.295.6594.369](https://doi.org/10.1136/bmj.295.6594.369)
+- Chiplonkar SA, Agte VV. Extent of error in estimating nutrient intakes from food tables versus laboratory estimates of cooked foods. _Asia Pac J Clin Nutr_. 2007;16(2):227-239. (fonte complementar)
+
+**Histórico**
+
+| Versão | Data       | Mudança        |
+| ------ | ---------- | -------------- |
+| v1     | 02/12/2026 | Versão inicial |
+
+---

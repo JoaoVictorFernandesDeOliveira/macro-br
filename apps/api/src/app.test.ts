@@ -207,6 +207,8 @@ describe('documentação', () => {
       '/v1/conta',
       '/v1/eu',
       '/v1/metas-profissional',
+      '/v1/refeicoes',
+      '/v1/refeicoes/{id}',
       '/v1/registros',
       '/v1/registros/agua',
       '/v1/registros/medidas',

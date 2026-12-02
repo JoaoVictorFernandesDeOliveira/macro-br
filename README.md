@@ -178,6 +178,7 @@ Regras iniciais (a lista completa será montada em `docs/regras.md`, cobrindo to
 | Proteína por refeição e posição geral | 1,4–2,0 g/kg/dia; 20–40 g por refeição | Jäger et al., 2017 — ISSN Position Stand, *J Int Soc Sports Nutr*, doi:10.1186/s12970-017-0177-8 |
 | Ritmo de perda para preservar músculo | 0,5–1% do peso por semana | Helms et al., 2014 — *J Int Soc Sports Nutr*, doi:10.1186/1550-2783-11-20 |
 | Déficit conforme % de gordura | Mais gordura → déficit pode ser maior | Aragon et al., 2017 — ISSN Position Stand: diets and body composition |
+| Margem de erro da tabela de alimentos | ±10% nas calorias e na proteína das refeições | Levine et al., 1987 — *BMJ*, doi:10.1136/bmj.295.6594.369 |
 | Energia de 1 kg de gordura | ~7.700 kcal | Valor de referência clássico (a revisar com modelos dinâmicos, ex.: Hall et al., 2011) |
 
 Casos que ainda serão pesquisados e documentados: pessoas com obesidade (proteína por massa magra ou peso ajustado), mulheres, idosos, iniciantes × treinados, ganho de massa (superávit), limites mínimos de calorias e ritmos máximos seguros.

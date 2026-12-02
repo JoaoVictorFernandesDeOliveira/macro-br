@@ -22,6 +22,13 @@
       "when": 1796231147101,
       "tag": "0002_foods_busca_categoria",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796232252022,
+      "tag": "0003_refeicoes_ordem_itens",
+      "breakpoints": true
     }
   ]
 }

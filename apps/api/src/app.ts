@@ -4,6 +4,7 @@ import type { Auth } from './auth.js';
 import { registerAccountRoutes } from './modules/account.js';
 import { registerAssessmentRoutes } from './modules/assessment.js';
 import { registerFoodRoutes } from './modules/foods.js';
+import { registerMealRoutes } from './modules/meals.js';
 import { registerMeRoutes } from './modules/me.js';
 import { registerSignupRoutes } from './modules/signup.js';
 import { registerTrackingRoutes } from './modules/tracking.js';
@@ -52,6 +53,7 @@ export function createApp({ db, auth }: AppDeps) {
   registerAssessmentRoutes(app);
   registerTrackingRoutes(app);
   registerFoodRoutes(app);
+  registerMealRoutes(app);
 
   app.doc('/v1/openapi.json', {
     openapi: '3.1.0',

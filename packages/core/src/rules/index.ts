@@ -1,8 +1,14 @@
 import type { RuleMeta } from '../types.js';
 import { meta as bmrMifflinStJeorV1Meta } from './bmr-mifflin-st-jeor/v1.js';
+import { meta as foodCompositionUncertaintyV1Meta } from './food-composition-uncertainty/v1.js';
 import { meta as proteinMinimumResistanceTrainingV1Meta } from './protein-minimum-resistance-training/v1.js';
 
 export { bmrMifflinStJeorV1, type BmrInput } from './bmr-mifflin-st-jeor/v1.js';
+export {
+  foodCompositionUncertaintyV1,
+  type FoodCompositionInput,
+  type FoodCompositionRange,
+} from './food-composition-uncertainty/v1.js';
 export {
   proteinMinimumResistanceTrainingV1,
   type ProteinMinimum,
@@ -16,4 +22,5 @@ export {
 export const RULES: readonly RuleMeta[] = [
   bmrMifflinStJeorV1Meta,
   proteinMinimumResistanceTrainingV1Meta,
+  foodCompositionUncertaintyV1Meta,
 ];
